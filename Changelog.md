@@ -1,5 +1,14 @@
 # Change log
 
+## 31.12.2026
+
+- Weeks 1-11 - corrected errors in equations and typos
+- Week 7 - added Eddington-Finkelstein coordinates and the black hole interior
+- Week 8 - added numerical values for light deflection and Mercury, effective potential, photon sphere and ISCO
+- Week 11 - added the fluid equation, cosmological constant and solutions for the scale factor
+- Weeks 7-11 - added exercises
+- Added a page with conventions
+
 ## 28.03.2022
 
 - Week 10 completed

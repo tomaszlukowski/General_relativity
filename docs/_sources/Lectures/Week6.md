@@ -40,7 +40,7 @@ $$
 
 What is the corresponding statement in GR? To answer this, consider a family of timelike geodesics, smoothly labelled by a parameter $s$, with $\tau$ the proper time along each geodesic so that $x^\mu(\tau;s)$ describe the family:
 
-```{image} ../Week6_pictures/week6_picture1.png
+```{image} Week6_pictures/week6_picture1.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -142,10 +142,10 @@ $$
 This suggests the vacuum equation for GR should be
 
 $$
-v^\kappa v^\lambda R_{\lambda \rho\,\,\,\kappa}^{\,\,\,\,\,\,\rho}=v^\kappa v^\lambda R_{\lambda\kappa}=0\,.
+v^\kappa v^\lambda R_{\lambda \rho\,\,\,\kappa}^{\,\,\,\,\,\,\rho}=-v^\kappa v^\lambda R_{\lambda\kappa}=0\,.
 $$
 
-This should be true for all timelike vectors $v^\mu$ and therefore we conslude that
+This should be true for all timelike vectors $v^\mu$ and therefore we conclude that
 
 $$
 R_{\mu\nu}=0\,.
@@ -159,12 +159,12 @@ This is the **vacuum Einstein equation**!
 Consider a vector field $\chi^\mu(x)$ satisfying
 
 $$
-\nabla_{(\mu}\chi_{\nu)}=\nabla_{\mu}\chi_{\nu}+\nabla_{\nu}\chi_{\mu}=0\,.
+\nabla_{(\mu}\chi_{\nu)}=\frac{1}{2}\left(\nabla_{\mu}\chi_{\nu}+\nabla_{\nu}\chi_{\mu}\right)=0\,.
 $$
 
 Such a vector field is called a **Killing vector field**.
 
-Consider an affinely parametrised geodesic $x^\mu(\lambda)$ and the quantity $k=\chi_\mu V^\mu$, where $V^\mu=\frac{dx^\mu}{d\lambda}$. Clearly, $k$ is a scalar quantity, independent of the coordinate choice and the choice of the parameter $\lambda$.
+Consider an affinely parametrised geodesic $x^\mu(\lambda)$ and the quantity $k=\chi_\mu V^\mu$, where $V^\mu=\frac{dx^\mu}{d\lambda}$. Clearly, $k$ is a scalar quantity, independent of the coordinate choice. It does depend on the normalisation of the affine parameter: under $\lambda\to\alpha\lambda$ we have $k\to k/\alpha$.
 
 ```{admonition} Exercise
 :class: Warning
@@ -192,13 +192,13 @@ $$
 \textnormal{Killing vectors} \longleftrightarrow \textnormal{symmetries of $g_{\mu\nu}$} \longleftrightarrow \textnormal{conserved quantities.}
 $$
 
-This is the Noether's theorem in General Relativity.
+This is Noether's theorem in General Relativity.
 
 ## Geodesic congruences and parallel transport
 
 Given a path $x^\mu(\lambda)$ we say that a vector $W^\mu$ is parallel transported along the path if $\frac{D W^\mu}{D\lambda}=0$.
 
-```{image} ../Week6_pictures/week6_picture2.png
+```{image} Week6_pictures/week6_picture2.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -210,7 +210,7 @@ Given a vector $W_0^\mu$ at $\lambda=0$, we can solve the equation $\frac{DW^\mu
 
 The value of $W^\mu$ at the end of the path depends on which path was taken.
 
-```{image} ../Week6_pictures/week6_picture3.png
+```{image} Week6_pictures/week6_picture3.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -220,7 +220,7 @@ If a vector $W^\mu$ is parallel transported along a geodesic with tangent vector
 
 For example, on $S^2$, the $W^i V_i$ is dot product of vectors:
 
-```{image} ../Week6_pictures/week6_picture4.png
+```{image} Week6_pictures/week6_picture4.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -230,7 +230,7 @@ We can extend the notion of parallel transport to vector fields: a congruence of
 
 The tangent vector $X^\mu=\frac{\partial x^\mu}{\partial \lambda}$ then becomes a vector field over all of the patch of space covered by the curves.
 
-```{image} ../Week6_pictures/week6_picture5.png
+```{image} Week6_pictures/week6_picture5.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -256,12 +256,12 @@ $$
 
 The Riemann tensor can be understood as follows:
 
-```{image} ../Week6_pictures/week6_picture6.png
+```{image} Week6_pictures/week6_picture6.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
 ```
 
 $$
-\frac{Z_1^\mu-Z_2^\mu}{\textnormal{Area}}=R_{\lambda\kappa\,\,\,\nu}^{\,\,\,\,\,\,\mu}X^\lambda Y^\kappa Z^\nu\,.
+\frac{Z_2^\mu-Z_1^\mu}{\textnormal{Area}}=R_{\lambda\kappa\,\,\,\nu}^{\,\,\,\,\,\,\mu}X^\lambda Y^\kappa Z^\nu\,.
 $$

@@ -20,7 +20,7 @@
     content: '\f328';
 }
 
-admonition.proposition {
+.admonition.proposition {
     border-left-color: rgba(255,105,180, 1);
 }
 .admonition.proposition .admonition-title {

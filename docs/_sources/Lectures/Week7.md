@@ -10,7 +10,7 @@ $$
 
 Consider the static gravitational field around a spherically symmetric object:
 
-```{image} ../Week7_pictures/week7_picture1.png
+```{image} Week7_pictures/week7_picture1.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -29,7 +29,7 @@ $$
 ```
 
 Note the following properties of this solution:
-- At fixed $t$ and $r$ (i.e. $dt=dx=0$) we have
+- At fixed $t$ and $r$ (i.e. $dt=dr=0$) we have
 
 $$
 ds^2=r^2(d\theta^2+\sin^2\theta d\phi^2)\,,
@@ -37,7 +37,7 @@ $$
 
 as we move in the $\theta$ and $\phi$ directions. This gives the *normal* geometry of a two-sphere of radius $r$ in spherical coordinates $(\theta,\phi)$:
 
-```{image} ../Week7_pictures/week7_picture2.png
+```{image} Week7_pictures/week7_picture2.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -58,7 +58,7 @@ We identify $M$ with the mass of the spherically symmetric object.
 - The solution is valid in the vacuum region around the object of mass $M$ (a different solution is needed inside it, depending on the mass distribution).
 - Usually the object itself extends beyond $r=2M$ (left figure):
 
-```{image} ../Week7_pictures/week7_picture3.png
+```{image} Week7_pictures/week7_picture3.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -70,9 +70,11 @@ But it can happen that all of the matter is contained inside the two-sphere radi
 
 $$
 \begin{align*}
-\int ds&=\int_{r=2M}^{r=r_0}\frac{dr}{\sqrt{1-\frac{2M}{r}}}=\int_{u=0}^{u=u_0}\sqrt{1+\frac{2M}{u}}\\&\approx \int_{u=0}^{u=u_0}\sqrt{\frac{2M}{u}}du\approx 2\sqrt{2M}[u^{\frac{1}{2}}]_0^{u_0}\approx 2\sqrt{2M}(r_0-2M)\,.
+\int ds&=\int_{r=2M}^{r=r_0}\frac{dr}{\sqrt{1-\frac{2M}{r}}}=\int_{u=0}^{u=u_0}\sqrt{1+\frac{2M}{u}}du\\&\approx \int_{u=0}^{u=u_0}\sqrt{\frac{2M}{u}}du\approx 2\sqrt{2M}[u^{\frac{1}{2}}]_0^{u_0}\approx 2\sqrt{2M}\sqrt{r_0-2M}\,,
 \end{align*}
 $$
+
+where $u=r-2M$ and the approximation is valid for $r_0$ close to $2M$.
 
 - It is a stationary spacetime since $g_{\mu\nu}$ has no explicit $t$-dependence. This means that flight-times of light signals will be independent of when they are sent. Also there is no $g_{tr}$, $g_{t\theta}$ or $g_{t\phi}$ element in the metric.
 - It is also symmetric if reverse time $t\to -t$. This means that flight times are independent of the direction around a loop. This means that the Schwarzschild solution is **static**.
@@ -81,7 +83,7 @@ $$
 
 Consider two fixed observers, one vertically above the other, held in place by rocket engines.
 
-```{image} ../Week7_pictures/week7_picture4.png
+```{image} Week7_pictures/week7_picture4.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -116,7 +118,7 @@ Suppose that the observer at $r=r_1$ sends a pulse of light towards the observer
 
 As Schwarzschild is static, the flight time is the same whenever the signal is sent.
 
-```{image} ../Week7_pictures/week7_picture5.png
+```{image} Week7_pictures/week7_picture5.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -142,7 +144,7 @@ Important comments:
 
 Consider a probe falling radially into the field ($d\theta=d\phi=0$).
 
-```{image} ../Week7_pictures/week7_picture6.png
+```{image} Week7_pictures/week7_picture6.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -179,7 +181,7 @@ $$
 Say that $\tau=\tau_0$ at $r=r_0$ (some arbitrary point). Then
 
 $$
-\int_{r_0}^{r_1}\sqrt{r}dr=-\sqrt{2M}\int_{\tau_0}^{\tau_1}
+\int_{r_0}^{r_1}\sqrt{r}dr=-\sqrt{2M}\int_{\tau_0}^{\tau_1}d\tau
 $$
 
 that implies
@@ -192,13 +194,13 @@ This means that proper time experienced by probe to hit $r_1=2M$ is **finite**!
 
 What about the coordinate time $\Delta t$? ($\Delta t$ is the time interval as seen by an observer watching from $r=\infty$).
 
-In this case:
+In this case (recall that we set $E=1$):
 
 $$
-\frac{dr}{d\tau}=\frac{dr}{dt}\frac{dt}{d\tau}=\frac{dr}{dt}\dot{t}=\frac{E}{1-\frac{2M}{r}}\frac{dr}{dt}\,.
+\frac{dr}{d\tau}=\frac{dr}{dt}\frac{dt}{d\tau}=\frac{dr}{dt}\dot{t}=\frac{1}{1-\frac{2M}{r}}\frac{dr}{dt}\,.
 $$
 
-Since $\sqrt{r}\frac{dr}{d\tau}=-\sqrt{2M}$ then $\frac{E\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}=-\sqrt{2M}$. This equation is harder to integrate, but we are only interested in the qualitative result here. Let $r=2M+\epsilon$, then $dr=d\epsilon$ and we have
+Since $\sqrt{r}\frac{dr}{d\tau}=-\sqrt{2M}$ then $\frac{\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}=-\sqrt{2M}$. This equation is harder to integrate, but we are only interested in the qualitative result here. Let $r=2M+\epsilon$, then $dr=d\epsilon$ and we have
 
 $$
 1-\frac{2M}{r}=\frac{\epsilon}{r}\approx \frac{\epsilon}{2M\left(1+\frac{\epsilon}{2M}\right)}\approx \frac{\epsilon}{2M}\,.
@@ -207,25 +209,25 @@ $$
 With this approximation we have
 
 $$
-\frac{E\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}\approx E\sqrt{2M+\epsilon}\left(\frac{\epsilon}{2M}\right)^{-1}\frac{d\epsilon}{dt}\approx \frac{2ME\sqrt{2M}}{\epsilon}\frac{d\epsilon}{dt}\,,
+\frac{\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}\approx \sqrt{2M+\epsilon}\left(\frac{\epsilon}{2M}\right)^{-1}\frac{d\epsilon}{dt}\approx \frac{2M\sqrt{2M}}{\epsilon}\frac{d\epsilon}{dt}\,,
 $$
 
 so the equation becomes
 
 $$
-\frac{d\epsilon}{\epsilon}\approx -\frac{dt}{2ME}\,.
+\frac{d\epsilon}{\epsilon}\approx -\frac{dt}{2M}\,.
 $$
 
 If the start of the trajectory is at $\epsilon=\epsilon_0$ at $t=t_0$, and the end is at $\epsilon=\epsilon_1$ at $t=t_1$ then
 
 $$
-\boxed{\int_{\epsilon_0}^{\epsilon_1}\frac{d\epsilon}{\epsilon}\approx -\frac{1}{2ME}\int_{t=t_0}^{t=t_1}dt}\quad\Rightarrow\quad \boxed{\log(\epsilon_1)-\log(\epsilon_0)\approx -\frac{t_1-t_0}{2ME}=-\frac{\Delta t}{2ME}}\,,
+\boxed{\int_{\epsilon_0}^{\epsilon_1}\frac{d\epsilon}{\epsilon}\approx -\frac{1}{2M}\int_{t=t_0}^{t=t_1}dt}\quad\Rightarrow\quad \boxed{\log(\epsilon_1)-\log(\epsilon_0)\approx -\frac{t_1-t_0}{2M}=-\frac{\Delta t}{2M}}\,,
 $$
 
 and finally
 
 $$
-\Delta t=2ME\left[\log\epsilon_0-\log\epsilon_1\right]\,.
+\Delta t=2M\left[\log\epsilon_0-\log\epsilon_1\right]\,.
 $$
 
 This means that $\Delta t\to\infty$ as $\epsilon_1\to 0$.
@@ -234,5 +236,75 @@ This means that $\Delta t\to\infty$ as $\epsilon_1\to 0$.
 It takes $\infty$ coordinate time to reach $r=2M$.
 ```
 
+## Crossing the horizon
 
->
+We found that a falling probe reaches $r=2M$ in a finite proper time $\Delta\tau$, but at infinite coordinate time $t$. This suggests that there is nothing wrong with the spacetime at $r=2M$, and that the problem is in our choice of the coordinate $t$. We will now find better coordinates.
+
+### Eddington-Finkelstein coordinates
+
+Radial null geodesics have $ds^2=0$ and $d\theta=d\phi=0$, so
+
+$$
+\boxed{\left(1-\frac{2M}{r}\right)dt^2=\frac{dr^2}{1-\frac{2M}{r}}}\quad\Rightarrow\quad\boxed{dt=\pm\frac{dr}{1-\frac{2M}{r}}=\pm dr_\star}\,,
+$$
+
+where we introduced the **tortoise coordinate**
+
+$$
+r_\star=r+2M\log\left|\frac{r}{2M}-1\right|\,.
+$$
+
+Ingoing light rays have $t+r_\star=const$. We therefore use $v=t+r_\star$ as a new coordinate instead of $t$. Substituting $dt=dv-\frac{dr}{1-\frac{2M}{r}}$ into the Schwarzschild metric we find
+
+$$
+ds^2=-\left(1-\frac{2M}{r}\right)dv^2+2\,dv\,dr+r^2(d\theta^2+\sin^2\theta d\phi^2)\,.
+$$
+
+These are the **ingoing Eddington-Finkelstein coordinates**. All components of the metric are finite at $r=2M$, and $\det g_{\mu\nu}=-r^4\sin^2\theta$ does not vanish there, so the inverse metric is finite too.
+
+```{important}
+The singularity of the Schwarzschild metric at $r=2M$ is only a **coordinate singularity**. The metric can be extended smoothly to $0<r<2M$.
+```
+
+### Why nothing can escape
+
+In the new coordinates the radial light rays satisfy
+
+$$
+dv\left[-\left(1-\frac{2M}{r}\right)dv+2dr\right]=0\,,
+$$
+
+which gives two families:
+
+- ingoing rays: $v=const$,
+- the second family: $\frac{dr}{dv}=\frac{1}{2}\left(1-\frac{2M}{r}\right)$.
+
+For $r>2M$ the second family has $\frac{dr}{dv}>0$ and these rays move outwards. At $r=2M$ we have $\frac{dr}{dv}=0$ and the light ray stays at $r=2M$. For $r<2M$ we have $\frac{dr}{dv}<0$, so even the "outgoing" light rays move towards smaller $r$. Massive particles move inside the light cones, therefore they must also move towards $r=0$. The surface $r=2M$ is an **event horizon**, and the region inside it is called a **black hole**.
+
+### The singularity at $r=0$
+
+To decide whether a singularity is physical we need to look at scalars, because they do not depend on the choice of coordinates. In vacuum $R=0$ and $R_{\mu\nu}=0$, so the simplest useful choice is
+
+$$
+R_{\mu\nu\lambda\kappa}R^{\mu\nu\lambda\kappa}=\frac{48M^2}{r^6}\,.
+$$
+
+At $r=2M$ this is finite and equal to $\frac{3}{4M^4}$. For $r\to 0$ it diverges, and therefore $r=0$ is a true **curvature singularity** that cannot be removed by changing coordinates.
+
+```{admonition} Exercise
+:class: warning
+
+Consider the probe with $E=1$ from the previous section. Show that the proper time it takes to fall from $r=2M$ to $r=0$ is $\Delta\tau=\frac{4M}{3}$. What is it in seconds for a black hole with the mass of the Sun?
+```
+
+```{admonition} Exercise
+:class: warning
+
+Check that $\frac{dr_\star}{dr}=\left(1-\frac{2M}{r}\right)^{-1}$ and derive the metric in the ingoing Eddington-Finkelstein coordinates.
+```
+
+```{admonition} Exercise
+:class: warning
+
+A fixed observer at $r_1=3M$ sends light with frequency $\nu_1$ to a fixed observer at infinity. What frequency is received?
+```

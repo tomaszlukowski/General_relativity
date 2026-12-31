@@ -12,13 +12,13 @@ $$
 \text{Gravity = Geometry}
 $$
 ```
-In these series of lectures you will learn how to understand the effects that we usually attribute to gravity: falling object, planets orbiting around their stars, etc., are due to the fact that the spacetime is curved in the presence of massive objects. Before explaining how this curved spacetime can be described, we will start by revisiting flat spacetime that we are familiar with from Special Relativity.
+In this series of lectures you will learn how to understand the effects that we usually attribute to gravity: falling object, planets orbiting around their stars, etc., are due to the fact that the spacetime is curved in the presence of massive objects. Before explaining how this curved spacetime can be described, we will start by revisiting flat spacetime that we are familiar with from Special Relativity.
 
 ## Newtonian physics:
 
-In Newtonian physics, time is **absolute** $\rightarrow$ all observables and clocks agree on all time measurements. The transformation law between *inertial frames* moving with constant relative velocity looks like this:
+In Newtonian physics, time is **absolute** $\rightarrow$ all observers and clocks agree on all time measurements. The transformation law between *inertial frames* moving with constant relative velocity looks like this:
 
-```{image} ../Week1_pictures/week1_picture1.png
+```{image} Week1_pictures/week1_picture1.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -33,7 +33,7 @@ t'=t,
 \end{cases}
 $$
 
- where $v$ is the relative velocity between the observers. We call these transformations the Galilean transformations. Laws of Newtonian physics are invariant under these transformation. For example, for a particle moving freely, i.e. no acceleration, we have
+ where $v$ is the relative velocity between the observers. We call these transformations the Galilean transformations. Laws of Newtonian physics are invariant under these transformations. For example, for a particle moving freely, i.e. no acceleration, we have
 
  $$
  \boxed{\ddot{x}=0}\,\,\Rightarrow \,\,\boxed{\ddot{x}'=\ddot{x}-\frac{d^2}{dt^2}(vt)=\ddot{x}=0}
@@ -53,7 +53,7 @@ But, the transformation between them is different because the time is not absolu
 
 In Special Relativity, the previous picture needs to be modified and it looks like this:
 
-```{image} ../Week1_pictures/week1_picture2.png
+```{image} Week1_pictures/week1_picture2.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -73,17 +73,17 @@ $$
 
 A very important consequence is that time measurements are **not** the same for all observers. In particular, the amount of time that passes according to a physical clock depends on how the clock moves:
 
-```{image} ../Week1_pictures/week1_picture3.png
+```{image} Week1_pictures/week1_picture3.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
 ```
 
-The time recorded by the two clocks $A$ and $B$ may not be the same. It will be even more important in Gereral Relativity: since there is no global notion of time then physical time interval measurements made by clocks do not correspond to the value of coordinate $t$ on the spacetime.
+The time recorded by the two clocks $A$ and $B$ may not be the same. It will be even more important in General Relativity: since there is no global notion of time then physical time interval measurements made by clocks do not correspond to the value of coordinate $t$ on the spacetime.
 
 ### Minkowski space
 
-Let us establish some conventions for the Minkowski space that we will used in this lecture. We will write four-vectors as $(x^0,x^1,x^2,x^3)=(ct,x,y,z)=(x^\mu)$. The Minkowski space metric will be
+Let us establish some conventions for the Minkowski space that we will use in this lecture. We will write four-vectors as $(x^0,x^1,x^2,x^3)=(ct,x,y,z)=(x^\mu)$. The Minkowski space metric will be
 
 $$
 (\eta_{\mu\nu})=\begin{pmatrix}-1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}
@@ -112,7 +112,7 @@ We say that the separation between two events given by the four-vector $\Delta x
 
 This can be visualised by drawing the light-cone decomposition of the Minkowski space:
 
-```{image} ../Week1_pictures/week1_picture4.png
+```{image} Week1_pictures/week1_picture4.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -124,7 +124,7 @@ In the previous part we found invariant interval between two events. In General 
 
 Consider a path $\gamma$ in spacetime parametrised by the parameter $\lambda$:
 
-```{image} ../Week1_pictures/week1_picture5.png
+```{image} Week1_pictures/week1_picture5.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -174,7 +174,7 @@ $$
 
 For example, the $t$ coordinate of an inertial frame corresponds to the proper time as recorded by a clock which is stationary in that frame:
 
-  ```{image} ../Week1_pictures/week1_picture6.png
+  ```{image} Week1_pictures/week1_picture6.png
   :class: bg-primary mb-1
   :width: 300px
   :align: center
@@ -190,7 +190,7 @@ $$
 For any timelike path, we can use $\tau$, the proper time, as the parameter that parametrises our path. Then
 
 $$
-\boxed{ds^2=-c^2 d\tau^2=\eta{dx^\mu}dx^{\nu}} \,\,\Rightarrow\,\, \boxed{\eta_{\mu\nu}\frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}=-c^2}
+\boxed{ds^2=-c^2 d\tau^2=\eta_{\mu\nu}dx^\mu dx^\nu} \,\,\Rightarrow\,\, \boxed{\eta_{\mu\nu}\frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}=-c^2}
 $$
 
 ### Four-velocity and four-momentum
@@ -218,15 +218,15 @@ Find an invariant expression for the energy of the particle as seen by an observ
 
 To answer this question we need to first ask what we mean by 'seen by an observer'. This just means that we are looking for the first component of the four-momentum in the inertial frame where the observer is at rest at a given point.
 
-```{image} ../Week1_pictures/week1_picture7.png
+```{image} Week1_pictures/week1_picture7.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
 ```
 
-In the rest frame the four-velocity of the observer is $v'^{\mu}=(1,\vec{0})$. Then $p'^{\mu}=(E',\vec{p}')$ and we have $\eta_{\mu\nu}v'^{\mu}p'^{\nu}=-E'$. Since this expression is invariant and therefore independent of the frame, we find that $E'=-\eta_{\mu\nu}v^{\mu}p^{\nu}$, where $p^\mu$ is in the four-momentum in the original frame.
+In the rest frame the four-velocity of the observer is $v'^{\mu}=(1,\vec{0})$. Then $p'^{\mu}=(E',\vec{p}')$ and we have $\eta_{\mu\nu}v'^{\mu}p'^{\nu}=-E'$. Since this expression is invariant and therefore independent of the frame, we find that $E'=-\eta_{\mu\nu}v^{\mu}p^{\nu}$, where $p^\mu$ is the four-momentum in the original frame.
 
-This approach to solving problems in relativity will be quite common in General Relativity, where we will often go to the frame where things simplify, for example the (instantenous) rest frame, and find the solution there, and then use the fact that invariant quantities (fully contracted) can be calculated in any frame.
+This approach to solving problems in relativity will be quite common in General Relativity, where we will often go to the frame where things simplify, for example the (instantaneous) rest frame, and find the solution there, and then use the fact that invariant quantities (fully contracted) can be calculated in any frame.
 
 ## Action for relativistic particles
 
@@ -238,7 +238,7 @@ $$
 
 for the trajectory depicted below:
 
-```{image} ../Week1_pictures/week1_picture8.png
+```{image} Week1_pictures/week1_picture8.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -261,10 +261,10 @@ The Lagrangian does not depend explicitly on $x^\mu$ and therefore the right-han
 $$
 \begin{align*}
 \frac{\partial L}{\partial\dot{x}^\mu}&=
-\frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}\cdot\frac{\partial}{\partial\dot{x}^\mu}\left(-\eta_{\mu\nu} \dot{x}^\mu \dot{x}^\nu\right)=
+\frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}\cdot\frac{\partial}{\partial\dot{x}^\mu}\left(-\eta_{\rho\nu} \dot{x}^\rho \dot{x}^\nu\right)=
 \frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}(-\eta_{\rho\nu})\left(\frac{\partial \dot{x}^\rho}{\partial \dot{x}^\mu}\dot{x}^\nu+\dot{x}^\rho\frac{\partial \dot{x}^\nu}{\partial \dot{x}^\mu}\right)=\\
 &=\frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}(-\eta_{\rho\nu})\left(\delta_\mu^\rho\dot{x}^\nu+\dot{x}^\rho\delta_\mu^\nu\right)=
-\frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}\left(-\eta_{\mu\nu}\dot{x}^\nu-\eta_{\rho\mu}\dot{x}^\rho\right)=\frac{-\eta_{\mu\nu}\dot{x}^\nu}{\sqrt{-\eta_{\mu\nu} \dot{x}^\mu \dot{x}^\nu}}\,,
+\frac{1}{2\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}\left(-\eta_{\mu\nu}\dot{x}^\nu-\eta_{\rho\mu}\dot{x}^\rho\right)=\frac{-\eta_{\mu\nu}\dot{x}^\nu}{\sqrt{-\eta_{\sigma\lambda} \dot{x}^\sigma \dot{x}^\lambda}}\,,
 \end{align*}
 $$
 
@@ -320,7 +320,7 @@ Word of warning when using the simpler action which we defined above: this actio
 
 Before we close this part, we want to describe accelerating frames in Newtonian physics. Consider two reference frames:
 
-```{image} ../Week1_pictures/week1_picture9.png
+```{image} Week1_pictures/week1_picture9.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -336,16 +336,16 @@ $$
 
 This motion can be depicted as:
 
-```{image} ../Week1_pictures/week1_picture10.png
+```{image} Week1_pictures/week1_picture10.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
 ```
 
-The situation in the right figure is indistinguishable from a constant gravitational field strength of strength $g=a$ in the negative $x$-direction. The equations of motion:
+The situation in the right figure is indistinguishable from a constant gravitational field of strength $g=a$ in the negative $x$-direction. The equations of motion:
 
 $$
-\boxed{F=ma}\,\,\Rightarrow\,\,\boxed{ m\ddot{x}=-mg}\,\,\Rightarrow\,\, \boxed{\ddot{x}=-g}\,\,\Rightarrow\,\, \boxed{\ddot{x}=x_0+vt-\frac{1}{2}gt^2}
+\boxed{F=ma}\,\,\Rightarrow\,\,\boxed{ m\ddot{x}=-mg}\,\,\Rightarrow\,\, \boxed{\ddot{x}=-g}\,\,\Rightarrow\,\, \boxed{x=x_0+vt-\frac{1}{2}gt^2}
 $$
 
 This is the same equation of motion as for a particle in a gravitational field.

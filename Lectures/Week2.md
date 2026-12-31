@@ -12,7 +12,7 @@ Since this action is reparametrisation invariant, we can choose how to parametri
 
 ```{math}
 :label: non-rel-action
-S=-mc^2\int dt \sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}=-mc^2\int dt \,\gamma\,
+S=-mc^2\int dt \sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}=-mc^2\int dt \,\gamma^{-1}\,,
 ```
 
 where $\dot{\vec{x}}=\frac{d\vec{x}}{dt}$. By doing this we lost explicit reparametrisation invariance but it will allow us to take the first step towards a reparametrisation invariant action for an interacting particle.
@@ -30,21 +30,21 @@ We want to write a relativistic action that depends on $x^\mu$, is Lorentz invar
 Let us start by modifying the action [](non-rel-action) by adding a potential term, as we would do in the non-relativistic case:
 
 $$
-S=\int dt\left[ -mc^2\sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}-V(\vec{x})\right]=\int d\lambda\left[\sqrt{-\eta_{\mu\nu}\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}}-V(x^\mu)\right],
+S=\int dt\left[ -mc^2\sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}-V(\vec{x})\right]=\int d\lambda\left[-mc\sqrt{-\eta_{\mu\nu}\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}}-V(\vec{x})\frac{dt}{d\lambda}\right],
 $$
 
 and ask if this can come from an action that is reparametrisation invariant? We need to find a potential function that scales in such a way that after change of a parametrisation, the scale compensates the one coming from the $d\lambda$ term. One option would be to add a linear term in $ \frac{dx^\mu}{d\lambda}$. Then, to preserve the Lorentz invariance, we need to contract it with something. This motivates us to introduce a function $A_\mu(x)$ to write:
 
 $$
-S=\int d\lambda\left[\sqrt{-\eta_{\mu\nu}\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}}-q A_{\mu}(x)\frac{dx^\mu}{d\lambda}\right].
+S=\int d\lambda\left[-mc\sqrt{-\eta_{\mu\nu}\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}}-q A_{\mu}(x)\frac{dx^\mu}{d\lambda}\right].
 $$
 
 where $q$ is a constant that determines the strength of coupling of our particle to the new term $A_\mu(x)$. It is easy to check that this action is reparametrisation invariant.
 
-To understand the physics of this action, we again choose the parametrisation to come from an inertial observer: $\lambda=t$ in some inertial coordinate system. If we write $A_\mu=(\frac{\phi(x)}{c},\vec{A}(x))$ we can write our action as:
+To understand the physics of this action, we again choose the parametrisation to come from an inertial observer: $\lambda=t$ in some inertial coordinate system. If we write $A_\mu=(\frac{\phi(x)}{c},-\vec{A}(x))$ we can write our action as:
 
 $$
-S=\int dt\left[ -mc^2\sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}-q\,\phi(\vec{x})-q\vec{A}(\vec{x})\cdot\vec{\dot{x}}\right]
+S=\int dt\left[ -mc^2\sqrt{1-\frac{\dot{\vec{x}}^2}{c^2}}-q\,\phi(\vec{x})+q\vec{A}(\vec{x})\cdot\vec{\dot{x}}\right]
 $$
 
 This is nothing else than the action of a particle with electric charge $q$ moving in the background of an electromagnetic field described by potentials $\phi(x)$ and $\vec{A}(x)$. We therefore rediscovered the relativistic electrodynamics.
@@ -64,7 +64,7 @@ $$
 S=\int dt \left[-mc^2 +\frac{m}{2}\vec{\dot{x}}^2-m\phi(\vec{x})+\ldots\right].
 $$
 
-The first term is a constant giving the rest mass energy of the particle, while the remaining two terms describe a non-relativistic particle moving in the potential $m\phi(\vec{x})$. Since this potential is proportional to the mass of the particle we identify the force associate to it as gravity.
+The first term is a constant giving the rest mass energy of the particle, while the remaining two terms describe a non-relativistic particle moving in the potential $m\phi(\vec{x})$. Since this potential is proportional to the mass of the particle we identify the force associated to it as gravity.
 
 There is a subtle but important detail in the derivation above: notice that the same mass $m$ appears both in front of the kinetic term and the potential term and from the point of view of the Newtonian physics there is no reason why these two coefficients should be the same. However, since we started from a relativistic action, they come from the same coefficient sitting in front of the integral in the action. In Newtonian physics, we could call the mass in the kinetic term the inertial mass $m_I$, while the mass in front of the potential term, the gravitational mass $m_G$. The fact that in relativistic physics they are naturally equal has been confirmed in classical physics long time ago to high precision (around $10^{-13}$) and it is known as the (weak) equivalence principle.
 
@@ -131,7 +131,7 @@ $$
 This implies
 
 $$
-\boxed{v(\tau)=\frac{dx}{dt}=\frac{dx}{d\tau}\frac{d\tau}{dt}}\quad\Rightarrow \quad \boxed{\frac{dx}{dt}=c\sinh\left(\frac{a\tau}{c}\right)}\quad\Rightarrow\quad \boxed{x=\frac{c^2}{a}\cosh\left(\frac{a\tau}{c}\right)-\frac{c^2}{a}}
+\boxed{v(\tau)=\frac{dx}{dt}=\frac{dx}{d\tau}\frac{d\tau}{dt}}\quad\Rightarrow \quad \boxed{\frac{dx}{d\tau}=c\sinh\left(\frac{a\tau}{c}\right)}\quad\Rightarrow\quad \boxed{x=\frac{c^2}{a}\cosh\left(\frac{a\tau}{c}\right)-\frac{c^2}{a}}
 $$
 
 The resulting trajectory is a hyperbola
@@ -142,7 +142,7 @@ $$
 
 This trajectory is depicted in the figure below
 
-```{image} ../Week2_pictures/week2_picture4.png
+```{image} Week2_pictures/week2_picture4.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -163,13 +163,13 @@ $$
 
 We illustrate this coordinate system in the figure below.
 
-```{image} ../Week2_pictures/week2_picture5.png
+```{image} Week2_pictures/week2_picture5.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
 ```
 
-These coordinates do not cover all of the Minkowski space but only the quadrant in the figure. This comes from the fact that not all signals from all regions of the space-time can be exchanged with the accelerating observer. This is closely relates to the idea of a horizon in General Relativity.
+These coordinates do not cover all of the Minkowski space but only the quadrant in the figure. This comes from the fact that not all signals from all regions of the space-time can be exchanged with the accelerating observer. This is closely related to the idea of a horizon in General Relativity.
 
 Finally, we look at the metric experienced by the accelerating observer. We simply substitute the relation between coordinates $(t,x)$ and $(\tau,\rho)$ into the Minkowski space metric to find:
 
@@ -208,21 +208,21 @@ Freely-falling  (not-rotating) frames are *locally* inertial, i.e. all physical 
 
 The notion of local inertial frame can be intuitively understood in the following example: imagine the curved surface of a sphere and the tangent plane to it at some point.
 
-```{image} ../Week2_pictures/week2_picture6.png
+```{image} Week2_pictures/week2_picture6.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
 ```
 
- In a small neighbourhood of the point where the plane touches the sphere, the sphere *looks flat*. But as you move away from tha point, the effects of curvature become important. In General Relativity, a local inertial frame can be thought of as the tangent space (locally) to some curved spacetime.
+ In a small neighbourhood of the point where the plane touches the sphere, the sphere *looks flat*. But as you move away from that point, the effects of curvature become important. In General Relativity, a local inertial frame can be thought of as the tangent space (locally) to some curved spacetime.
 
 ## Tidal forces
 
-In the previous section we said that constant gravitational force cannot be distinguished from a constant acceleration. However, if we have a changing, non-uniform gravitational field with potential $\phi(\vec{x})$, then there will be tidal forces and we will be able to distinguish the two scenarios if we perform a **non-local** experinment. The following discussion allows us to quantify what we mean by the word 'local' when we define local inertial frames.
+In the previous section we said that constant gravitational force cannot be distinguished from a constant acceleration. However, if we have a changing, non-uniform gravitational field with potential $\phi(\vec{x})$, then there will be tidal forces and we will be able to distinguish the two scenarios if we perform a **non-local** experiment. The following discussion allows us to quantify what we mean by the word 'local' when we define local inertial frames.
 
 Consider the field due to a mass (e.g. a planet) at two nearby points $\vec{x}_1$ and $\vec{x}_2$:
 
-```{image} ../Week2_pictures/week2_picture1.png
+```{image} Week2_pictures/week2_picture1.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -236,7 +236,7 @@ $$
 \boxed{\vec{y}=\vec{x}_2-\vec{x}_1}\quad \Rightarrow\quad  \boxed{\ddot{\vec{y}}=-\left(\vec{\nabla}\phi\Big|_{\vec{x}+\vec{y}}-\vec{\nabla}\phi\Big|_{\vec{x}}\right)}\quad\Rightarrow\quad \boxed{\ddot{y}_i=-\left(\partial_i\phi\Big|_{\vec{x}+\vec{y}}-\partial_i\phi\Big|_{\vec{x}}\right)\sim -\left(y^j\partial_j\partial_i\phi\Big|_{\vec{x}}+\mathcal{O}(y^2)\right)}
 $$
 
-This means that roughly $\ddot{y}_i=-(\partial_j\partial_i\phi)y^j$, so $\ddot{y}_i$, the relative acceleration, is small if $y$ is small. But as the separation $\vec{y}$ grows, the relative acceleration becomes more significant (provided $\partial_i\partial_j\phi\neq 0$). In General Relativity, we think of gravity as beeing *locally* indistinguishable from accelerating frame:
+This means that roughly $\ddot{y}_i=-(\partial_j\partial_i\phi)y^j$, so $\ddot{y}_i$, the relative acceleration, is small if $y$ is small. But as the separation $\vec{y}$ grows, the relative acceleration becomes more significant (provided $\partial_i\partial_j\phi\neq 0$). In General Relativity, we think of gravity as being *locally* indistinguishable from accelerating frame:
 
 ```{important}
  Locally = ignoring tidal forces
@@ -248,7 +248,7 @@ This means that roughly $\ddot{y}_i=-(\partial_j\partial_i\phi)y^j$, so $\ddot{y
 
 Let us first introduce a particular set of observers that will allow us to talk about events in presence of gravity. Let us imagine that we have a lattice of rods with clocks attached to them.
 
-```{image} ../Week2_pictures/week2_picture7.png
+```{image} Week2_pictures/week2_picture7.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -267,7 +267,7 @@ Spacetimes that are stationary but not static can arise around for example rotat
 
 Consider  shining light  along a freely-falling tube. In the local inertial frame attached to the tube, light passes through the tube as in an inertial frame in Special Relativity. But in the rigid lattice frame, the tube falls downward and therefore also the light needs to follow its trajectory. This means that the light ray must be deflected downwards by gravity!
 
-```{image} ../Week2_pictures/week2_picture8.png
+```{image} Week2_pictures/week2_picture8.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -278,13 +278,13 @@ Consider  shining light  along a freely-falling tube. In the local inertial fram
 We have already observed that a weak gravitational field changes the temporal component of the metric to be:
 
 $$
-g_{00}(x)=1+\frac{2\phi(x)}{c^2}\,.
+g_{00}(x)=-\left(1+\frac{2\phi(x)}{c^2}\right).
 $$
 
 Let us assume that $\phi(x)$ is such that $\phi(x)=\phi(|\vec{x}|)=\phi(r)<0$ and $\phi(r)\to 0$ when $r\to \infty$. This means that the observer sitting at a fixed distance $r$ from the gravity source will measure a time intervals
 
 $$
-d\tau^2=g_{00}dt^2=\left(1+\frac{2\phi(r)}{c^2}\right)dt^2\,.
+d\tau^2=-g_{00}dt^2=\left(1+\frac{2\phi(r)}{c^2}\right)dt^2\,.
 $$
 
 Therefore, if an asymptotic observer at $r\to \infty$ measures time $t$ then the observer at distance $r$ will measure time
@@ -299,7 +299,7 @@ which means that time goes slower in the presence of a massive, gravitational ob
 
 Consider a photon moving down towards Earth. At a particular instance, the photon passes  through the roof of a freely falling cabin (i.e. local inertial frame) which is stationary with respect to the rigid lattice at that instant. Say that this is the time $t=0$ according to the local inertial frame observer.
 
-```{image} ../Week2_pictures/week2_picture2.png
+```{image} Week2_pictures/week2_picture2.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -307,25 +307,25 @@ Consider a photon moving down towards Earth. At a particular instance, the photo
 
 We assume that the cabin has the height $\Delta h$ and the photon has frequency $\nu$ in the local inertial frame. Local inertial observer just sees Special Relativity.
 
-```{image} ../Week2_pictures/week2_picture3.png
+```{image} Week2_pictures/week2_picture3.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
 ```
 
- This event is also observed by an observer attached to the rigid lattice. At $t=0$, the cabin is at rest with respect to lattice, which implies that observer also sees photon frequency $\nu$. At event B, the cabin has velocity downwards:
+ This event is also observed by an observer attached to the rigid lattice. At $t=0$, the cabin is at rest with respect to lattice, which implies that observer also sees photon frequency $\nu$. At event B, the cabin is moving downwards with speed:
 
 $$
-v\approx -gt\approx -\frac{g\Delta h}{c}\,.
+v\approx gt\approx \frac{g\Delta h}{c}\,.
 $$
 
 In the local inertial frame, the lattice observer at B is moving upwards towards the photon with velocity $v$. Then the lattice observer sees a Doppler-shifted frequency:
 
 $$
-\boxed{\nu_{\textnormal{obs}}=\left(1+\frac{v}{c}\right)\nu}\quad \Rightarrow\quad \boxed{\Delta\nu=\nu_{\textnormal{obs}}-\nu=\frac{v}{c}\nu=-\frac{g\Delta h}{c^2}\nu}\quad \Rightarrow \quad \boxed{\frac{\Delta\nu}{\nu}=-\frac{g\Delta h}{c^2}}
+\boxed{\nu_{\textnormal{obs}}=\left(1+\frac{v}{c}\right)\nu}\quad \Rightarrow\quad \boxed{\Delta\nu=\nu_{\textnormal{obs}}-\nu=\frac{v}{c}\nu=\frac{g\Delta h}{c^2}\nu}\quad \Rightarrow \quad \boxed{\frac{\Delta\nu}{\nu}=\frac{g\Delta h}{c^2}}
 $$
 
-Since we have $g=\frac{d\phi}{dx}$, then $\Delta \phi=g\Delta h$, and finally
+Since we have $g=\frac{d\phi}{dx}$ and the photon moves down by $\Delta h$, then $\Delta \phi=-g\Delta h$, and finally
 
 $$
 \boxed{\Delta \log\nu=-\frac{1}{c^2}\Delta\phi}\quad \Rightarrow\quad \boxed{\nu_{\textnormal{obs}}=\nu_0 e^{-(\phi-\phi_0)/c^2}}
@@ -336,7 +336,7 @@ where $\nu_0$ is the frequency at potential $\phi_0$.
 ```{admonition} Important point
 :class: warning
 
- The frequency shift is not due to anything happening to the photon as it *falls*. It is due to the clocks of the observer running at different speeds. The fixed observer at B is moving with respect to the local inertial frame of the cabin, so their clock appears to run slow in the local inertial frame (standard special relativity Doppler shift).
+ The frequency shift is not due to anything happening to the photon as it *falls*: in the local inertial frame of the cabin its frequency is $\nu$ all the way down. It arises because fixed observers at different gravitational potentials have clocks that run at different rates. In the calculation above it appears as the ordinary first-order Doppler shift, because the fixed observer at B is moving towards the photon in the local inertial frame. The special-relativistic time dilation of that observer's clock is only of order $v^2/c^2$ and is negligible here.
 ```
 
 As an example, let us take $\phi(r)=-\frac{GM}{r}$. Then
@@ -345,4 +345,4 @@ $$
 \nu_{\textnormal{obs}}=\nu_0 \exp\left(\frac{GM}{c^2 r}-\frac{GM}{c^2 r_0}\right)\approx \nu_0\left(1+\frac{GM}{c^2 r}-\frac{GM}{c^2 r_0}\right)=\nu_0\left(1+\frac{GM}{c^2 r_0 r}\Delta h\right).
 $$
 
-This means that the observed frequency is higher than the frequency in the local inertial frame. If we reverted the situation and send a light ray upwards then the frequency observed by an observer far away from the gravity source would measure a lower frequency than the one sent. This is a red-shift associated to gravitational fields.
+This means that the observed frequency is higher than the frequency in the local inertial frame (a blue-shift). If we reverted the situation and send a light ray upwards then the frequency observed by an observer far away from the gravity source would measure a lower frequency than the one sent. This is a red-shift associated to gravitational fields.

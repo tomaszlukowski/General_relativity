@@ -145,7 +145,7 @@ Symmetries:
 Using the second relation from above we have
 
 $$
-g^{\mu\lambda}R_{\mu\nu\lambda\kappa}=g^{\mu\lambda}R_{\lambda\kappa\mu\nu}=R_{\nu\kappa}=R_{\kappa\lambda}\,,
+g^{\mu\lambda}R_{\mu\nu\lambda\kappa}=g^{\mu\lambda}R_{\lambda\kappa\mu\nu}=R_{\nu\kappa}=R_{\kappa\nu}\,,
 $$
 and therefore the Ricci tensor is symmetric.
 
@@ -218,7 +218,7 @@ $$
 v'^\mu=\frac{dx'^\mu}{d\tau}=\left(\frac{\partial x'^\mu}{\partial x^\nu}\right)\frac{dx^\nu}{d\tau}=\left(\frac{\partial x'^\mu}{\partial x^\nu}\right)v^\nu\,.
 $$
 
-In Special Relativity, free massive particles move along trajectories which extremise the proper time $\int\tau$ and thus the action:
+In Special Relativity, free massive particles move along trajectories which extremise the proper time $\int d\tau$ and thus the action:
 
 $$
 S=-m\int d\tau=-m\int d\lambda\sqrt{-\eta_{\mu\nu}\frac{dx^\mu}{d\lambda}\frac{dx^\nu}{d\lambda}}\,.
@@ -271,7 +271,7 @@ $$
 
 This is the geodesic equation, but where does the constraint $g_{\mu\nu} \dot{x}^\mu \dot{x}^\nu=const$ come from?
 
-If a Lagrangian $L(x,\dot{x},\lambda)$ does not explicitly depent on $\lambda$, then the Hamiltonian $H=\dot{x}^\mu\frac{\partial L}{\partial\dot{x}^\mu}-L$ has $\frac{dH}{d\lambda}=0$ is constant along the trajectory. Here
+If a Lagrangian $L(x,\dot{x},\lambda)$ does not explicitly depend on $\lambda$, then the Hamiltonian $H=\dot{x}^\mu\frac{\partial L}{\partial\dot{x}^\mu}-L$ has $\frac{dH}{d\lambda}=0$ is constant along the trajectory. Here
 
 $$
 H=\dot{x}^\mu(g_{\mu\nu}\dot{x}^\nu)-\left(\frac{1}{2}g_{\mu\nu}\dot{x}^\mu\dot{x}^\nu\right)=\frac{1}{2}g_{\mu\nu}\dot{x}^\mu\dot{x}^\nu=const\,.

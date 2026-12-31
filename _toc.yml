@@ -22,6 +22,10 @@ parts:
     - file: Lectures/Week9
     - file: Lectures/Week10
     - file: Lectures/Week11
+- caption: Reference
+  numbered: false
+  chapters:
+    - file: Lectures/Conventions
 - caption: Changelog
   numbered: false
   chapters:

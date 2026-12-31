@@ -2,9 +2,9 @@
 
 ## Cosmological spacetimes
 
-In this part of the lecture, we want to think about the Universe as a whole. The Universe is build out of stars and galaxies, but if we zoom out then they appear as a smooth fluid (like molecules in a glass of water).
+In this part of the lecture, we want to think about the Universe as a whole. The Universe is built out of stars and galaxies, but if we zoom out then they appear as a smooth fluid (like molecules in a glass of water).
 
-```{image} ../Week9_pictures/week9_picture1.png
+```{image} Week9_pictures/week9_picture1.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -41,7 +41,7 @@ The function $a(t)$ is called the **scale factor**.
 
 Let us focus on the following situation:
 
-```{image} ../Week9_pictures/week9_picture2.png
+```{image} Week9_pictures/week9_picture2.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -59,10 +59,10 @@ $$
 ds=a(t)ds_{\textnormal{Euclidean}}\,.
 $$
 
-Then integrating alond a spacelike geodesic:
+Then integrating along a spacelike geodesic:
 
 $$
-\Delta s=\int a(t)ds_{\textnormal{Euxlidean}}=a(t)\int ds_{\textnormal{Euclidean}}=a(t)|\vec{x}_2-\vec{x}_1|\,,
+\Delta s=\int a(t)ds_{\textnormal{Euclidean}}=a(t)\int ds_{\textnormal{Euclidean}}=a(t)|\vec{x}_2-\vec{x}_1|\,,
 $$
 
 where the last expression tells us that the distance is calculated as ordinary distance in space, multiplied by the scale factor that can change in time.
@@ -78,7 +78,7 @@ $$
 - Temporal Euler-Lagrange equation:
 
 $$
-\frac{d}{d\lambda}(2\dot{t})=2a\dot{a}(\delta_{ij}\dot{x}^i\dot{x}^j)\,.
+\frac{d}{d\lambda}(-2\dot{t})=2a\frac{da}{dt}(\delta_{ij}\dot{x}^i\dot{x}^j)\,.
 $$
 
 - Spatial Euler-Lagrange equation:
@@ -104,7 +104,7 @@ This is a conservation law that come from the spatial translation symmetry of th
 For timelike geodesic $L=-1$ that implies
 
 $$
-\boxed{-\dot{t}^2+a^2\delta_{ij}\dot{x}^i\dot{x}^j=-1}\quad \Rightarrow \quad \boxed{-\dot{t}^2+a^2\left(\frac{|\vec{p}|^2}{a^4}\right)=-1}\quad\Rightarrow\quad \boxed{\dot{t}^2=1-\frac{|\vec{p}|^2}{a^2}}\,,
+\boxed{-\dot{t}^2+a^2\delta_{ij}\dot{x}^i\dot{x}^j=-1}\quad \Rightarrow \quad \boxed{-\dot{t}^2+a^2\left(\frac{|\vec{p}|^2}{a^4}\right)=-1}\quad\Rightarrow\quad \boxed{\dot{t}^2=1+\frac{|\vec{p}|^2}{a^2}}\,,
 $$
 
 that is a function of $t$ only.
@@ -113,13 +113,13 @@ We can find a class of solutions to this equation: let us take $\dot{\vec{x}}=\v
 
 The physical distance between observers at fixed $\vec{x}$ is changing with time because $a(t)$ changes with time.
 
-```{image} ../Week9_pictures/week9_picture3.png
+```{image} Week9_pictures/week9_picture3.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
 ```
 
-We call these motion the **Hubble flow**. Anything at constant $\vec{x}$ is said to be comoving with the Hubble flow.
+We call this motion the **Hubble flow**. Anything at constant $\vec{x}$ is said to be comoving with the Hubble flow.
 
 Physical distances between points are $s=a(t)x_0$ and therefore
 
@@ -135,7 +135,7 @@ Note that actually measuring the physical distance $s$ is difficult because the 
 
 ## Conformal time
 
-So far: we study a spacially flat, homogeneous and isotropic cosmology with the metric:
+So far: we study a spatially flat, homogeneous and isotropic cosmology with the metric:
 
 $$
 ds^2=-dt^2+a(t)^2(\delta_{ij}dx^idx^j)\,.
@@ -181,7 +181,7 @@ $$
 
 This implies that $\vec{x}=(x_0\pm \sigma,y_0,z_0)=\vec{x}_0\pm \sigma \hat{p}$, where $\hat{p}$ is the unit vector in direction of $\vec{p}$. Using conformal time, light rays follow $45^\circ$ lines like in the Minkowski space.
 
-```{image} ../Week9_pictures/week9_picture4.png
+```{image} Week9_pictures/week9_picture4.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -193,7 +193,7 @@ Next, we want to ask what happens to the frequency of light rays as they propaga
 
 Consider a galaxy at $x=x_g$ sending light signals back to observer at $x=0$, as in the figure.
 
-```{image} ../Week9_pictures/week9_picture5.png
+```{image} Week9_pictures/week9_picture5.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -207,7 +207,7 @@ $$
 d\tau^2=-ds^2=-a(\sigma)^2(-d\sigma^2+d\vec{x}^2)=a(\sigma)^2 d\sigma^2\,,
 $$
 
-for constant $\vec{x}$. We find $d\tau=a(\sigma) d\sigma$ and therefore $\Delta \tau_g=a(\sigma_g)\Delta\sigma_g$ and $\Delta \tau_0=a(\tau_0)\Delta\sigma_g$. This implies
+for constant $\vec{x}$. We find $d\tau=a(\sigma) d\sigma$ and therefore $\Delta \tau_g=a(\sigma_g)\Delta\sigma_g$ and $\Delta \tau_0=a(\sigma_0)\Delta\sigma_0=a(\sigma_0)\Delta\sigma_g$. This implies
 
 $$
 \Delta\tau_0=\frac{a(\sigma_0)}{a(\sigma_g)}\Delta\tau_g\,.
@@ -264,3 +264,15 @@ We arrive at the **Hubble's law**
 $$
 z\approx \Delta_g H(\sigma_g)\,.
 $$
+
+```{admonition} Exercise
+:class: warning
+
+Take $a(t)=\left(\frac{t}{t_0}\right)^{\frac{2}{3}}$. Find the conformal time $\sigma(t)$ with $\sigma(0)=0$, and show that $H=\frac{2}{3t}$.
+```
+
+```{admonition} Exercise
+:class: warning
+
+Consider a massive particle that moves with respect to the Hubble flow. Use $p^i=a^2\dot{x}^i=const$ to show that $a\frac{|d\vec{x}|}{d\tau}\propto\frac{1}{a}$. What happens to the motion of the particle at late times in an expanding universe?
+```

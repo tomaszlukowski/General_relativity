@@ -1,280 +1,419 @@
 
 <!DOCTYPE html>
 
-<html>
+
+<html lang="en" data-content_root="../" >
+
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>7. Week 7 &#8212; General relativity</title>
-    
-  <link href="../_static/css/theme.css" rel="stylesheet">
-  <link href="../_static/css/index.ff1ffe594081f20da1ef19478df9384b.css" rel="stylesheet">
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
 
-    
-  <link rel="stylesheet"
-    href="../_static/vendor/fontawesome/5.13.0/css/all.min.css">
-  <link rel="preload" as="font" type="font/woff2" crossorigin
-    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-solid-900.woff2">
-  <link rel="preload" as="font" type="font/woff2" crossorigin
-    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-brands-400.woff2">
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-    
-      
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/format.css?v=c1168b34" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-book-theme.css?digest=c3fdc42140077d1ad13ad2f1588a4309" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/format.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" />
-    
-  <link rel="preload" as="script" href="../_static/js/index.be7d3bbb2ef33a8344ce.js">
-
-    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
-    <script src="../_static/doctools.js"></script>
-    <script src="../_static/togglebutton.js"></script>
-    <script src="../_static/clipboard.min.js"></script>
-    <script src="../_static/copybutton.js"></script>
-    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown, .tag_hide_input div.cell_input, .tag_hide-input div.cell_input, .tag_hide_output div.cell_output, .tag_hide-output div.cell_output, .tag_hide_cell.cell, .tag_hide-cell.cell';</script>
-    <script src="../_static/sphinx-book-theme.12a9622fbb08dcb3a2a40b2c02b83a57.js"></script>
-    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script async="async" src="https://unpkg.com/thebe@0.5.1/lib/index.js"></script>
-    <script>
-        const thebe_selector = ".thebe"
-        const thebe_selector_input = "pre"
-        const thebe_selector_output = ".output"
-    </script>
-    <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Lectures/Week7';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="8. Week 8" href="Week8.html" />
     <link rel="prev" title="6. Week 6" href="Week6.html" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="docsearch:language" content="None">
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
     
-
-    <!-- Google Analytics -->
-    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  <body data-spy="scroll" data-target="#bd-toc-nav" data-offset="80">
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
     
-    <div class="container-fluid" id="banner"></div>
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
 
-    
-
-    <div class="container-xl">
-      <div class="row">
-          
-<div class="col-12 col-md-3 bd-sidebar site-navigation show" id="site-navigation">
-    
-        <div class="navbar-brand-box">
-    <a class="navbar-brand text-wrap" href="../index.html">
-      
-      
-      
-      <h1 class="site-logo" id="site-title">General relativity</h1>
-      
-    </a>
-</div><form class="bd-search d-flex align-items-center" action="../search.html" method="get">
-  <i class="icon fas fa-search"></i>
-  <input type="search" class="form-control" name="q" id="search-input" placeholder="Search this book..." aria-label="Search this book..." autocomplete="off" >
-</form><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
-    <div class="bd-toc-item active">
-        <ul class="nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="../intro.html">
-   General relativity
-  </a>
- </li>
-</ul>
-<p aria-level="2" class="caption" role="heading">
- <span class="caption-text">
-  Lectures
- </span>
-</p>
-<ul class="current nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="Week1.html">
-   1. Week 1
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week2.html">
-   2. Week 2
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week3.html">
-   3. Week 3
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week4.html">
-   4. Week 4
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week5.html">
-   5. Week 5
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week6.html">
-   6. Week 6
-  </a>
- </li>
- <li class="toctree-l1 current active">
-  <a class="current reference internal" href="#">
-   7. Week 7
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week8.html">
-   8. Week 8
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week9.html">
-   9. Week 9
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week10.html">
-   10. Week 10
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week11.html">
-   11. Week 11
-  </a>
- </li>
-</ul>
-<p aria-level="2" class="caption" role="heading">
- <span class="caption-text">
-  Changelog
- </span>
-</p>
-<ul class="nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="../Changelog.html">
-   Change log
-  </a>
- </li>
-</ul>
-
-    </div>
-</nav> <!-- To handle the deprecated key -->
-
-<div class="navbar_extra_footer">
-  Powered by <a href="https://jupyterbook.org">Jupyter Book</a>
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
-</div>
-
-
-          
-
-
-          
-<main class="col py-md-3 pl-md-4 bd-content overflow-auto" role="main">
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
     
-    <div class="topbar container-xl fixed-top">
-    <div class="topbar-contents row">
-        <div class="col-12 col-md-3 bd-topbar-whitespace site-navigation show"></div>
-        <div class="col pl-md-4 topbar-main">
-            
-            <button id="navbar-toggler" class="navbar-toggler ml-0" type="button" data-toggle="collapse"
-                data-toggle="tooltip" data-placement="bottom" data-target=".site-navigation" aria-controls="navbar-menu"
-                aria-expanded="true" aria-label="Toggle navigation" aria-controls="site-navigation"
-                title="Toggle navigation" data-toggle="tooltip" data-placement="left">
-                <i class="fas fa-bars"></i>
-                <i class="fas fa-arrow-left"></i>
-                <i class="fas fa-arrow-up"></i>
-            </button>
-            
-            
-<div class="dropdown-buttons-trigger">
-    <button id="dropdown-buttons-trigger" class="btn btn-secondary topbarbtn" aria-label="Download this page"><i
-            class="fas fa-download"></i></button>
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
 
-    <div class="dropdown-buttons">
-        <!-- ipynb file if we had a myst markdown file -->
-        
-        <!-- Download raw file -->
-        <a class="dropdown-buttons" href="../_sources/Lectures/Week7.md"><button type="button"
-                class="btn btn-secondary topbarbtn" title="Download source file" data-toggle="tooltip"
-                data-placement="left">.md</button></a>
-        <!-- Download PDF via print -->
-        <button type="button" id="download-print" class="btn btn-secondary topbarbtn" title="Print to PDF"
-            onClick="window.print()" data-toggle="tooltip" data-placement="left">.pdf</button>
-    </div>
-</div>
-
-            <!-- Source interaction buttons -->
-
-            <!-- Full screen (wrap in <a> to have style consistency -->
-
-<a class="full-screen-button"><button type="button" class="btn btn-secondary topbarbtn" data-toggle="tooltip"
-        data-placement="bottom" onclick="toggleFullScreen()" aria-label="Fullscreen mode"
-        title="Fullscreen mode"><i
-            class="fas fa-expand"></i></button></a>
-
-            <!-- Launch buttons -->
-
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
         </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
 
-        <!-- Table of contents -->
-        <div class="d-none d-md-block col-md-2 bd-toc show">
-            
-            <div class="tocsection onthispage pt-5 pb-3">
-                <i class="fas fa-list"></i> Contents
-            </div>
-            <nav id="bd-toc-nav" aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#schwarzschild-spacetimes">
-   7.1. Schwarzschild Spacetimes
-  </a>
- </li>
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#frequency-shifts-revisited">
-   7.2. Frequency shifts (revisited)
-  </a>
- </li>
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#infalling-observer">
-   7.3. Infalling observer
-  </a>
- </li>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">General relativity</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    General relativity
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Lectures</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Week1.html">1. Week 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week2.html">2. Week 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week3.html">3. Week 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week4.html">4. Week 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week5.html">5. Week 5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week6.html">6. Week 6</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">7. Week 7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week8.html">8. Week 8</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week9.html">9. Week 9</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week10.html">10. Week 10</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week11.html">11. Week 11</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Conventions.html">Conventions</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Changelog</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../Changelog.html">Change log</a></li>
 </ul>
 
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/Lectures/Week7.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 7</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schwarzschild-spacetimes">7.1. Schwarzschild Spacetimes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#frequency-shifts-revisited">7.2. Frequency shifts (revisited)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#infalling-observer">7.3. Infalling observer</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#crossing-the-horizon">7.4. Crossing the horizon</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#eddington-finkelstein-coordinates">7.4.1. Eddington-Finkelstein coordinates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-nothing-can-escape">7.4.2. Why nothing can escape</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-singularity-at-r-0">7.4.3. The singularity at <span class="math notranslate nohighlight">\(r=0\)</span></a></li>
+</ul>
+</li>
+</ul>
             </nav>
         </div>
     </div>
 </div>
-    <div id="main-content" class="row">
-        <div class="col-12 col-md-9 pl-md-3 pr-md-0">
-        
-              <div>
+
+              
                 
-  <div class="tex2jax_ignore mathjax_ignore section" id="week-7">
-<h1><span class="section-number">7. </span>Week 7<a class="headerlink" href="#week-7" title="Permalink to this headline">¶</a></h1>
-<div class="section" id="schwarzschild-spacetimes">
-<h2><span class="section-number">7.1. </span>Schwarzschild Spacetimes<a class="headerlink" href="#schwarzschild-spacetimes" title="Permalink to this headline">¶</a></h2>
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="week-7">
+<h1><span class="section-number">7. </span>Week 7<a class="headerlink" href="#week-7" title="Link to this heading">#</a></h1>
+<section id="schwarzschild-spacetimes">
+<h2><span class="section-number">7.1. </span>Schwarzschild Spacetimes<a class="headerlink" href="#schwarzschild-spacetimes" title="Link to this heading">#</a></h2>
 <p>Last time we argued that the equation of motion for the gravitational field in a vacuum spacetime should be</p>
 <div class="math notranslate nohighlight">
 \[
 R_{\mu\nu}=0\,.
 \]</div>
 <p>Consider the static gravitational field around a spherically symmetric object:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture1.png"><img alt="Week7_pictures/week7_picture1.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture1.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture1.png"><img alt="../_images/week7_picture1.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture1.png" style="width: 400px;" />
+</a>
 <div class="tip admonition">
 <p class="admonition-title">Birkhoff’s theorem</p>
 <ul class="simple">
@@ -293,14 +432,15 @@ ds^2=-\left(1-\frac{2M}{r}\right)dt^2+\frac{dr^2}{1-\frac{2M}{r}}+r^2(d\theta^2+
 </div>
 <p>Note the following properties of this solution:</p>
 <ul class="simple">
-<li><p>At fixed <span class="math notranslate nohighlight">\(t\)</span> and <span class="math notranslate nohighlight">\(r\)</span> (i.e. <span class="math notranslate nohighlight">\(dt=dx=0\)</span>) we have</p></li>
+<li><p>At fixed <span class="math notranslate nohighlight">\(t\)</span> and <span class="math notranslate nohighlight">\(r\)</span> (i.e. <span class="math notranslate nohighlight">\(dt=dr=0\)</span>) we have</p></li>
 </ul>
 <div class="math notranslate nohighlight">
 \[
 ds^2=r^2(d\theta^2+\sin^2\theta d\phi^2)\,,
 \]</div>
 <p>as we move in the <span class="math notranslate nohighlight">\(\theta\)</span> and <span class="math notranslate nohighlight">\(\phi\)</span> directions. This gives the <em>normal</em> geometry of a two-sphere of radius <span class="math notranslate nohighlight">\(r\)</span> in spherical coordinates <span class="math notranslate nohighlight">\((\theta,\phi)\)</span>:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture2.png"><img alt="Week7_pictures/week7_picture2.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture2.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture2.png"><img alt="../_images/week7_picture2.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture2.png" style="width: 400px;" />
+</a>
 <ul class="simple">
 <li><p>One can show that for <span class="math notranslate nohighlight">\(r\gg 2M\)</span>, if we introduce a new coordinate <span class="math notranslate nohighlight">\(\bar{r}=r-M\)</span>, then</p></li>
 </ul>
@@ -317,7 +457,8 @@ ds^2=-(1+2\phi)dt^2+(1-2\phi)d\vec{x}^2\,,
 <li><p>The solution is valid in the vacuum region around the object of mass <span class="math notranslate nohighlight">\(M\)</span> (a different solution is needed inside it, depending on the mass distribution).</p></li>
 <li><p>Usually the object itself extends beyond <span class="math notranslate nohighlight">\(r=2M\)</span> (left figure):</p></li>
 </ul>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture3.png"><img alt="Week7_pictures/week7_picture3.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture3.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture3.png"><img alt="../_images/week7_picture3.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture3.png" style="width: 400px;" />
+</a>
 <p>But it can happen that all of the matter is contained inside the two-sphere radius <span class="math notranslate nohighlight">\(r=2M\)</span> (right figure). the solution should then remain valid right up to <span class="math notranslate nohighlight">\(r=2M\)</span> and beyond. Clearly something interesting happens at <span class="math notranslate nohighlight">\(r=2M\)</span> (called the <strong>Schwarzschild radius</strong> of the object)!</p>
 <ul class="simple">
 <li><p>As <span class="math notranslate nohighlight">\(r\to \infty\)</span>, we have <span class="math notranslate nohighlight">\(ds^2\approx -dt^2+d\vec{x}^2\)</span>. This means that this is asymptotically flat solution. Moreover, for <span class="math notranslate nohighlight">\(r&gt;2M\)</span> we have <span class="math notranslate nohighlight">\(\frac{dr^2}{1-\frac{2M}{r}}&gt;dr^2\)</span>. This means that the physical distances between spheres at <span class="math notranslate nohighlight">\(r\)</span> and <span class="math notranslate nohighlight">\(r+\delta r\)</span> is slightly greater than <span class="math notranslate nohighlight">\(\delta r\)</span> (much greater as <span class="math notranslate nohighlight">\(r\to 2M\)</span>). Physical distance from <span class="math notranslate nohighlight">\(r=2M\)</span> to <span class="math notranslate nohighlight">\(r=r_0&gt;2M\)</span> is finite though:</p></li>
@@ -325,18 +466,20 @@ ds^2=-(1+2\phi)dt^2+(1-2\phi)d\vec{x}^2\,,
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{align*}
-\int ds&amp;=\int_{r=2M}^{r=r_0}\frac{dr}{\sqrt{1-\frac{2M}{r}}}=\int_{u=0}^{u=u_0}\sqrt{1+\frac{2M}{u}}\\&amp;\approx \int_{u=0}^{u=u_0}\sqrt{\frac{2M}{u}}du\approx 2\sqrt{2M}[u^{\frac{1}{2}}]_0^{u_0}\approx 2\sqrt{2M}(r_0-2M)\,.
+\int ds&amp;=\int_{r=2M}^{r=r_0}\frac{dr}{\sqrt{1-\frac{2M}{r}}}=\int_{u=0}^{u=u_0}\sqrt{1+\frac{2M}{u}}du\\&amp;\approx \int_{u=0}^{u=u_0}\sqrt{\frac{2M}{u}}du\approx 2\sqrt{2M}[u^{\frac{1}{2}}]_0^{u_0}\approx 2\sqrt{2M}\sqrt{r_0-2M}\,,
 \end{align*}
 \end{split}\]</div>
+<p>where <span class="math notranslate nohighlight">\(u=r-2M\)</span> and the approximation is valid for <span class="math notranslate nohighlight">\(r_0\)</span> close to <span class="math notranslate nohighlight">\(2M\)</span>.</p>
 <ul class="simple">
 <li><p>It is a stationary spacetime since <span class="math notranslate nohighlight">\(g_{\mu\nu}\)</span> has no explicit <span class="math notranslate nohighlight">\(t\)</span>-dependence. This means that flight-times of light signals will be independent of when they are sent. Also there is no <span class="math notranslate nohighlight">\(g_{tr}\)</span>, <span class="math notranslate nohighlight">\(g_{t\theta}\)</span> or <span class="math notranslate nohighlight">\(g_{t\phi}\)</span> element in the metric.</p></li>
 <li><p>It is also symmetric if reverse time <span class="math notranslate nohighlight">\(t\to -t\)</span>. This means that flight times are independent of the direction around a loop. This means that the Schwarzschild solution is <strong>static</strong>.</p></li>
 </ul>
-</div>
-<div class="section" id="frequency-shifts-revisited">
-<h2><span class="section-number">7.2. </span>Frequency shifts (revisited)<a class="headerlink" href="#frequency-shifts-revisited" title="Permalink to this headline">¶</a></h2>
+</section>
+<section id="frequency-shifts-revisited">
+<h2><span class="section-number">7.2. </span>Frequency shifts (revisited)<a class="headerlink" href="#frequency-shifts-revisited" title="Link to this heading">#</a></h2>
 <p>Consider two fixed observers, one vertically above the other, held in place by rocket engines.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture4.png"><img alt="Week7_pictures/week7_picture4.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture4.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture4.png"><img alt="../_images/week7_picture4.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture4.png" style="width: 400px;" />
+</a>
 <p>Then we write the four velocity:</p>
 <div class="math notranslate nohighlight">
 \[
@@ -359,7 +502,8 @@ v^\mu=\left(\frac{dx^\mu}{d\tau}\right)=\left(\frac{dt}{d\tau},\frac{dr}{d\tau},
 \]</div>
 <p>Suppose that the observer at <span class="math notranslate nohighlight">\(r=r_1\)</span> sends a pulse of light towards the observer at <span class="math notranslate nohighlight">\(r=r_2\)</span> at time intervals <span class="math notranslate nohighlight">\(\Delta \tau_1\)</span> according to their clock (i.e proper time). The coordinate time interval is <span class="math notranslate nohighlight">\(\Delta t_1=\left(1-\frac{2M}{r_1}\right)^{-\frac{1}{2}}\Delta\tau_1\)</span>.</p>
 <p>As Schwarzschild is static, the flight time is the same whenever the signal is sent.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture5.png"><img alt="Week7_pictures/week7_picture5.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture5.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture5.png"><img alt="../_images/week7_picture5.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture5.png" style="width: 400px;" />
+</a>
 <p>The difference in the coordinate times of arrival for the two signals at <span class="math notranslate nohighlight">\(r=r_2\)</span> will also be <span class="math notranslate nohighlight">\(\Delta t_2=\Delta t_1=\Delta t\)</span>. Then</p>
 <div class="math notranslate nohighlight">
 \[
@@ -375,11 +519,12 @@ v^\mu=\left(\frac{dx^\mu}{d\tau}\right)=\left(\frac{dt}{d\tau},\frac{dr}{d\tau},
 <li><p>If <span class="math notranslate nohighlight">\(r_2&gt;r_1\)</span> then <span class="math notranslate nohighlight">\(\nu_2=\frac{\left(1-\frac{2M}{r_1}\right)^{\frac{1}{2}}}{\left(1-\frac{2M}{r_2}\right)^{\frac{1}{2}}}\nu_1&lt;\nu_1\)</span>. This means that the observed frequency is <strong>red-shifted</strong> as the photon climbs out of the field.</p></li>
 <li><p>If <span class="math notranslate nohighlight">\(r_2=\infty\)</span> then <span class="math notranslate nohighlight">\(\nu_2=\left(1-\frac{2M}{r_1}\right)^{\frac{1}{2}}\nu_1\)</span>. So if <span class="math notranslate nohighlight">\(r_1\to 2M\)</span> then <span class="math notranslate nohighlight">\(\nu_2\to 0\)</span>. Equivalently, as <span class="math notranslate nohighlight">\(r_1\to 2M\)</span>, the observed time between the pulses received <span class="math notranslate nohighlight">\(\Delta \tau_2\to\infty\)</span>. This means that a probe at <span class="math notranslate nohighlight">\(r=2M+\epsilon\)</span> will appear to be in slow motion to a far away observer. It will appear to freeze in time at <span class="math notranslate nohighlight">\(r=2M\)</span>!</p></li>
 </ul>
-</div>
-<div class="section" id="infalling-observer">
-<h2><span class="section-number">7.3. </span>Infalling observer<a class="headerlink" href="#infalling-observer" title="Permalink to this headline">¶</a></h2>
+</section>
+<section id="infalling-observer">
+<h2><span class="section-number">7.3. </span>Infalling observer<a class="headerlink" href="#infalling-observer" title="Link to this heading">#</a></h2>
 <p>Consider a probe falling radially into the field (<span class="math notranslate nohighlight">\(d\theta=d\phi=0\)</span>).</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week7_pictures/week7_picture6.png"><img alt="Week7_pictures/week7_picture6.png" class="bg-primary mb-1 align-center" src="Week7_pictures/week7_picture6.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week7_picture6.png"><img alt="../_images/week7_picture6.png" class="bg-primary mb-1 align-center" src="../_images/week7_picture6.png" style="width: 400px;" />
+</a>
 <p>The probe follows a timelike geodesic: <span class="math notranslate nohighlight">\(t=t(\tau), r=r(\tau)\)</span>. This means that <span class="math notranslate nohighlight">\(L=-1\)</span> where <span class="math notranslate nohighlight">\(L\)</span> is the Lagrangian:</p>
 <div class="math notranslate nohighlight">
 \[
@@ -408,7 +553,7 @@ L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}\,.
 <p>Say that <span class="math notranslate nohighlight">\(\tau=\tau_0\)</span> at <span class="math notranslate nohighlight">\(r=r_0\)</span> (some arbitrary point). Then</p>
 <div class="math notranslate nohighlight">
 \[
-\int_{r_0}^{r_1}\sqrt{r}dr=-\sqrt{2M}\int_{\tau_0}^{\tau_1}
+\int_{r_0}^{r_1}\sqrt{r}dr=-\sqrt{2M}\int_{\tau_0}^{\tau_1}d\tau
 \]</div>
 <p>that implies</p>
 <div class="math notranslate nohighlight">
@@ -417,12 +562,12 @@ L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}\,.
 \]</div>
 <p>This means that proper time experienced by probe to hit <span class="math notranslate nohighlight">\(r_1=2M\)</span> is <strong>finite</strong>!</p>
 <p>What about the coordinate time <span class="math notranslate nohighlight">\(\Delta t\)</span>? (<span class="math notranslate nohighlight">\(\Delta t\)</span> is the time interval as seen by an observer watching from <span class="math notranslate nohighlight">\(r=\infty\)</span>).</p>
-<p>In this case:</p>
+<p>In this case (recall that we set <span class="math notranslate nohighlight">\(E=1\)</span>):</p>
 <div class="math notranslate nohighlight">
 \[
-\frac{dr}{d\tau}=\frac{dr}{dt}\frac{dt}{d\tau}=\frac{dr}{dt}\dot{t}=\frac{E}{1-\frac{2M}{r}}\frac{dr}{dt}\,.
+\frac{dr}{d\tau}=\frac{dr}{dt}\frac{dt}{d\tau}=\frac{dr}{dt}\dot{t}=\frac{1}{1-\frac{2M}{r}}\frac{dr}{dt}\,.
 \]</div>
-<p>Since <span class="math notranslate nohighlight">\(\sqrt{r}\frac{dr}{d\tau}=-\sqrt{2M}\)</span> then <span class="math notranslate nohighlight">\(\frac{E\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}=-\sqrt{2M}\)</span>. This equation is harder to integrate, but we are only interested in the qualitative result here. Let <span class="math notranslate nohighlight">\(r=2M+\epsilon\)</span>, then <span class="math notranslate nohighlight">\(dr=d\epsilon\)</span> and we have</p>
+<p>Since <span class="math notranslate nohighlight">\(\sqrt{r}\frac{dr}{d\tau}=-\sqrt{2M}\)</span> then <span class="math notranslate nohighlight">\(\frac{\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}=-\sqrt{2M}\)</span>. This equation is harder to integrate, but we are only interested in the qualitative result here. Let <span class="math notranslate nohighlight">\(r=2M+\epsilon\)</span>, then <span class="math notranslate nohighlight">\(dr=d\epsilon\)</span> and we have</p>
 <div class="math notranslate nohighlight">
 \[
 1-\frac{2M}{r}=\frac{\epsilon}{r}\approx \frac{\epsilon}{2M\left(1+\frac{\epsilon}{2M}\right)}\approx \frac{\epsilon}{2M}\,.
@@ -430,30 +575,92 @@ L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}\,.
 <p>With this approximation we have</p>
 <div class="math notranslate nohighlight">
 \[
-\frac{E\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}\approx E\sqrt{2M+\epsilon}\left(\frac{\epsilon}{2M}\right)^{-1}\frac{d\epsilon}{dt}\approx \frac{2ME\sqrt{2M}}{\epsilon}\frac{d\epsilon}{dt}\,,
+\frac{\sqrt{r}}{1-\frac{2M}{r}}\frac{dr}{dt}\approx \sqrt{2M+\epsilon}\left(\frac{\epsilon}{2M}\right)^{-1}\frac{d\epsilon}{dt}\approx \frac{2M\sqrt{2M}}{\epsilon}\frac{d\epsilon}{dt}\,,
 \]</div>
 <p>so the equation becomes</p>
 <div class="math notranslate nohighlight">
 \[
-\frac{d\epsilon}{\epsilon}\approx -\frac{dt}{2ME}\,.
+\frac{d\epsilon}{\epsilon}\approx -\frac{dt}{2M}\,.
 \]</div>
 <p>If the start of the trajectory is at <span class="math notranslate nohighlight">\(\epsilon=\epsilon_0\)</span> at <span class="math notranslate nohighlight">\(t=t_0\)</span>, and the end is at <span class="math notranslate nohighlight">\(\epsilon=\epsilon_1\)</span> at <span class="math notranslate nohighlight">\(t=t_1\)</span> then</p>
 <div class="math notranslate nohighlight">
 \[
-\boxed{\int_{\epsilon_0}^{\epsilon_1}\frac{d\epsilon}{\epsilon}\approx -\frac{1}{2ME}\int_{t=t_0}^{t=t_1}dt}\quad\Rightarrow\quad \boxed{\log(\epsilon_1)-\log(\epsilon_0)\approx -\frac{t_1-t_0}{2ME}=-\frac{\Delta t}{2ME}}\,,
+\boxed{\int_{\epsilon_0}^{\epsilon_1}\frac{d\epsilon}{\epsilon}\approx -\frac{1}{2M}\int_{t=t_0}^{t=t_1}dt}\quad\Rightarrow\quad \boxed{\log(\epsilon_1)-\log(\epsilon_0)\approx -\frac{t_1-t_0}{2M}=-\frac{\Delta t}{2M}}\,,
 \]</div>
 <p>and finally</p>
 <div class="math notranslate nohighlight">
 \[
-\Delta t=2ME\left[\log\epsilon_0-\log\epsilon_1\right]\,.
+\Delta t=2M\left[\log\epsilon_0-\log\epsilon_1\right]\,.
 \]</div>
 <p>This means that <span class="math notranslate nohighlight">\(\Delta t\to\infty\)</span> as <span class="math notranslate nohighlight">\(\epsilon_1\to 0\)</span>.</p>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
 <p>It takes <span class="math notranslate nohighlight">\(\infty\)</span> coordinate time to reach <span class="math notranslate nohighlight">\(r=2M\)</span>.</p>
 </div>
+</section>
+<section id="crossing-the-horizon">
+<h2><span class="section-number">7.4. </span>Crossing the horizon<a class="headerlink" href="#crossing-the-horizon" title="Link to this heading">#</a></h2>
+<p>We found that a falling probe reaches <span class="math notranslate nohighlight">\(r=2M\)</span> in a finite proper time <span class="math notranslate nohighlight">\(\Delta\tau\)</span>, but at infinite coordinate time <span class="math notranslate nohighlight">\(t\)</span>. This suggests that there is nothing wrong with the spacetime at <span class="math notranslate nohighlight">\(r=2M\)</span>, and that the problem is in our choice of the coordinate <span class="math notranslate nohighlight">\(t\)</span>. We will now find better coordinates.</p>
+<section id="eddington-finkelstein-coordinates">
+<h3><span class="section-number">7.4.1. </span>Eddington-Finkelstein coordinates<a class="headerlink" href="#eddington-finkelstein-coordinates" title="Link to this heading">#</a></h3>
+<p>Radial null geodesics have <span class="math notranslate nohighlight">\(ds^2=0\)</span> and <span class="math notranslate nohighlight">\(d\theta=d\phi=0\)</span>, so</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{\left(1-\frac{2M}{r}\right)dt^2=\frac{dr^2}{1-\frac{2M}{r}}}\quad\Rightarrow\quad\boxed{dt=\pm\frac{dr}{1-\frac{2M}{r}}=\pm dr_\star}\,,
+\]</div>
+<p>where we introduced the <strong>tortoise coordinate</strong></p>
+<div class="math notranslate nohighlight">
+\[
+r_\star=r+2M\log\left|\frac{r}{2M}-1\right|\,.
+\]</div>
+<p>Ingoing light rays have <span class="math notranslate nohighlight">\(t+r_\star=const\)</span>. We therefore use <span class="math notranslate nohighlight">\(v=t+r_\star\)</span> as a new coordinate instead of <span class="math notranslate nohighlight">\(t\)</span>. Substituting <span class="math notranslate nohighlight">\(dt=dv-\frac{dr}{1-\frac{2M}{r}}\)</span> into the Schwarzschild metric we find</p>
+<div class="math notranslate nohighlight">
+\[
+ds^2=-\left(1-\frac{2M}{r}\right)dv^2+2\,dv\,dr+r^2(d\theta^2+\sin^2\theta d\phi^2)\,.
+\]</div>
+<p>These are the <strong>ingoing Eddington-Finkelstein coordinates</strong>. All components of the metric are finite at <span class="math notranslate nohighlight">\(r=2M\)</span>, and <span class="math notranslate nohighlight">\(\det g_{\mu\nu}=-r^4\sin^2\theta\)</span> does not vanish there, so the inverse metric is finite too.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The singularity of the Schwarzschild metric at <span class="math notranslate nohighlight">\(r=2M\)</span> is only a <strong>coordinate singularity</strong>. The metric can be extended smoothly to <span class="math notranslate nohighlight">\(0&lt;r&lt;2M\)</span>.</p>
 </div>
+</section>
+<section id="why-nothing-can-escape">
+<h3><span class="section-number">7.4.2. </span>Why nothing can escape<a class="headerlink" href="#why-nothing-can-escape" title="Link to this heading">#</a></h3>
+<p>In the new coordinates the radial light rays satisfy</p>
+<div class="math notranslate nohighlight">
+\[
+dv\left[-\left(1-\frac{2M}{r}\right)dv+2dr\right]=0\,,
+\]</div>
+<p>which gives two families:</p>
+<ul class="simple">
+<li><p>ingoing rays: <span class="math notranslate nohighlight">\(v=const\)</span>,</p></li>
+<li><p>the second family: <span class="math notranslate nohighlight">\(\frac{dr}{dv}=\frac{1}{2}\left(1-\frac{2M}{r}\right)\)</span>.</p></li>
+</ul>
+<p>For <span class="math notranslate nohighlight">\(r&gt;2M\)</span> the second family has <span class="math notranslate nohighlight">\(\frac{dr}{dv}&gt;0\)</span> and these rays move outwards. At <span class="math notranslate nohighlight">\(r=2M\)</span> we have <span class="math notranslate nohighlight">\(\frac{dr}{dv}=0\)</span> and the light ray stays at <span class="math notranslate nohighlight">\(r=2M\)</span>. For <span class="math notranslate nohighlight">\(r&lt;2M\)</span> we have <span class="math notranslate nohighlight">\(\frac{dr}{dv}&lt;0\)</span>, so even the “outgoing” light rays move towards smaller <span class="math notranslate nohighlight">\(r\)</span>. Massive particles move inside the light cones, therefore they must also move towards <span class="math notranslate nohighlight">\(r=0\)</span>. The surface <span class="math notranslate nohighlight">\(r=2M\)</span> is an <strong>event horizon</strong>, and the region inside it is called a <strong>black hole</strong>.</p>
+</section>
+<section id="the-singularity-at-r-0">
+<h3><span class="section-number">7.4.3. </span>The singularity at <span class="math notranslate nohighlight">\(r=0\)</span><a class="headerlink" href="#the-singularity-at-r-0" title="Link to this heading">#</a></h3>
+<p>To decide whether a singularity is physical we need to look at scalars, because they do not depend on the choice of coordinates. In vacuum <span class="math notranslate nohighlight">\(R=0\)</span> and <span class="math notranslate nohighlight">\(R_{\mu\nu}=0\)</span>, so the simplest useful choice is</p>
+<div class="math notranslate nohighlight">
+\[
+R_{\mu\nu\lambda\kappa}R^{\mu\nu\lambda\kappa}=\frac{48M^2}{r^6}\,.
+\]</div>
+<p>At <span class="math notranslate nohighlight">\(r=2M\)</span> this is finite and equal to <span class="math notranslate nohighlight">\(\frac{3}{4M^4}\)</span>. For <span class="math notranslate nohighlight">\(r\to 0\)</span> it diverges, and therefore <span class="math notranslate nohighlight">\(r=0\)</span> is a true <strong>curvature singularity</strong> that cannot be removed by changing coordinates.</p>
+<div class="warning admonition">
+<p class="admonition-title">Exercise</p>
+<p>Consider the probe with <span class="math notranslate nohighlight">\(E=1\)</span> from the previous section. Show that the proper time it takes to fall from <span class="math notranslate nohighlight">\(r=2M\)</span> to <span class="math notranslate nohighlight">\(r=0\)</span> is <span class="math notranslate nohighlight">\(\Delta\tau=\frac{4M}{3}\)</span>. What is it in seconds for a black hole with the mass of the Sun?</p>
 </div>
+<div class="warning admonition">
+<p class="admonition-title">Exercise</p>
+<p>Check that <span class="math notranslate nohighlight">\(\frac{dr_\star}{dr}=\left(1-\frac{2M}{r}\right)^{-1}\)</span> and derive the metric in the ingoing Eddington-Finkelstein coordinates.</p>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">Exercise</p>
+<p>A fixed observer at <span class="math notranslate nohighlight">\(r_1=3M\)</span> sends light with frequency <span class="math notranslate nohighlight">\(\nu_1\)</span> to a fixed observer at infinity. What frequency is received?</p>
+</div>
+</section>
+</section>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -467,7 +674,7 @@ L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}\,.
             mode: "python"
         },
         kernelOptions: {
-            kernelName: "python3",
+            name: "python3",
             path: "./Lectures"
         },
         predefinedOutput: true
@@ -475,46 +682,113 @@ L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}\,.
     </script>
     <script>kernelName = 'python3'</script>
 
-              </div>
+                </article>
               
-        
-            <!-- Previous / next buttons -->
-<div class='prev-next-area'> 
-    <a class='left-prev' id="prev-link" href="Week6.html" title="previous page">
-        <i class="fas fa-angle-left"></i>
-        <div class="prev-next-info">
-            <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title"><span class="section-number">6. </span>Week 6</p>
-        </div>
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Week6.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><span class="section-number">6. </span>Week 6</p>
+      </div>
     </a>
-    <a class='right-next' id="next-link" href="Week8.html" title="next page">
-    <div class="prev-next-info">
+    <a class="right-next"
+       href="Week8.html"
+       title="next page">
+      <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
         <p class="prev-next-title"><span class="section-number">8. </span>Week 8</p>
-    </div>
-    <i class="fas fa-angle-right"></i>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
-        
-        </div>
-    </div>
-    <footer class="footer">
-    <div class="container">
-      <p>
-        
-          By Tomasz Lukowski<br/>
-        
-            &copy; Copyright 2021.<br/>
-      </p>
-    </div>
-  </footer>
-</main>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-      </div>
-    </div>
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schwarzschild-spacetimes">7.1. Schwarzschild Spacetimes</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#frequency-shifts-revisited">7.2. Frequency shifts (revisited)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#infalling-observer">7.3. Infalling observer</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#crossing-the-horizon">7.4. Crossing the horizon</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#eddington-finkelstein-coordinates">7.4.1. Eddington-Finkelstein coordinates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#why-nothing-can-escape">7.4.2. Why nothing can escape</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#the-singularity-at-r-0">7.4.3. The singularity at <span class="math notranslate nohighlight">\(r=0\)</span></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
   
-  <script src="../_static/js/index.be7d3bbb2ef33a8344ce.js"></script>
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tomasz Lukowski
+</p>
 
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
   </body>
 </html>

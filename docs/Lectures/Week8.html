@@ -1,285 +1,418 @@
 
 <!DOCTYPE html>
 
-<html>
+
+<html lang="en" data-content_root="../" >
+
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>8. Week 8 &#8212; General relativity</title>
-    
-  <link href="../_static/css/theme.css" rel="stylesheet">
-  <link href="../_static/css/index.ff1ffe594081f20da1ef19478df9384b.css" rel="stylesheet">
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
 
-    
-  <link rel="stylesheet"
-    href="../_static/vendor/fontawesome/5.13.0/css/all.min.css">
-  <link rel="preload" as="font" type="font/woff2" crossorigin
-    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-solid-900.woff2">
-  <link rel="preload" as="font" type="font/woff2" crossorigin
-    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-brands-400.woff2">
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-    
-      
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/format.css?v=c1168b34" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    
-    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-book-theme.css?digest=c3fdc42140077d1ad13ad2f1588a4309" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/format.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/panels-main.c949a650a448cc0ae9fd3441c0e17fb0.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/panels-variables.06eb56fa6e07937060861dad626602ad.css" />
-    
-  <link rel="preload" as="script" href="../_static/js/index.be7d3bbb2ef33a8344ce.js">
-
-    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
-    <script src="../_static/doctools.js"></script>
-    <script src="../_static/togglebutton.js"></script>
-    <script src="../_static/clipboard.min.js"></script>
-    <script src="../_static/copybutton.js"></script>
-    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown, .tag_hide_input div.cell_input, .tag_hide-input div.cell_input, .tag_hide_output div.cell_output, .tag_hide-output div.cell_output, .tag_hide_cell.cell, .tag_hide-cell.cell';</script>
-    <script src="../_static/sphinx-book-theme.12a9622fbb08dcb3a2a40b2c02b83a57.js"></script>
-    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script async="async" src="https://unpkg.com/thebe@0.5.1/lib/index.js"></script>
-    <script>
-        const thebe_selector = ".thebe"
-        const thebe_selector_input = "pre"
-        const thebe_selector_output = ".output"
-    </script>
-    <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Lectures/Week8';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="9. Week 9" href="Week9.html" />
     <link rel="prev" title="7. Week 7" href="Week7.html" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="docsearch:language" content="None">
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
     
-
-    <!-- Google Analytics -->
-    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  <body data-spy="scroll" data-target="#bd-toc-nav" data-offset="80">
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
     
-    <div class="container-fluid" id="banner"></div>
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
 
-    
-
-    <div class="container-xl">
-      <div class="row">
-          
-<div class="col-12 col-md-3 bd-sidebar site-navigation show" id="site-navigation">
-    
-        <div class="navbar-brand-box">
-    <a class="navbar-brand text-wrap" href="../index.html">
-      
-      
-      
-      <h1 class="site-logo" id="site-title">General relativity</h1>
-      
-    </a>
-</div><form class="bd-search d-flex align-items-center" action="../search.html" method="get">
-  <i class="icon fas fa-search"></i>
-  <input type="search" class="form-control" name="q" id="search-input" placeholder="Search this book..." aria-label="Search this book..." autocomplete="off" >
-</form><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
-    <div class="bd-toc-item active">
-        <ul class="nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="../intro.html">
-   General relativity
-  </a>
- </li>
-</ul>
-<p aria-level="2" class="caption" role="heading">
- <span class="caption-text">
-  Lectures
- </span>
-</p>
-<ul class="current nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="Week1.html">
-   1. Week 1
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week2.html">
-   2. Week 2
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week3.html">
-   3. Week 3
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week4.html">
-   4. Week 4
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week5.html">
-   5. Week 5
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week6.html">
-   6. Week 6
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week7.html">
-   7. Week 7
-  </a>
- </li>
- <li class="toctree-l1 current active">
-  <a class="current reference internal" href="#">
-   8. Week 8
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week9.html">
-   9. Week 9
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week10.html">
-   10. Week 10
-  </a>
- </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="Week11.html">
-   11. Week 11
-  </a>
- </li>
-</ul>
-<p aria-level="2" class="caption" role="heading">
- <span class="caption-text">
-  Changelog
- </span>
-</p>
-<ul class="nav bd-sidenav">
- <li class="toctree-l1">
-  <a class="reference internal" href="../Changelog.html">
-   Change log
-  </a>
- </li>
-</ul>
-
-    </div>
-</nav> <!-- To handle the deprecated key -->
-
-<div class="navbar_extra_footer">
-  Powered by <a href="https://jupyterbook.org">Jupyter Book</a>
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
-</div>
-
-
-          
-
-
-          
-<main class="col py-md-3 pl-md-4 bd-content overflow-auto" role="main">
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
     
-    <div class="topbar container-xl fixed-top">
-    <div class="topbar-contents row">
-        <div class="col-12 col-md-3 bd-topbar-whitespace site-navigation show"></div>
-        <div class="col pl-md-4 topbar-main">
-            
-            <button id="navbar-toggler" class="navbar-toggler ml-0" type="button" data-toggle="collapse"
-                data-toggle="tooltip" data-placement="bottom" data-target=".site-navigation" aria-controls="navbar-menu"
-                aria-expanded="true" aria-label="Toggle navigation" aria-controls="site-navigation"
-                title="Toggle navigation" data-toggle="tooltip" data-placement="left">
-                <i class="fas fa-bars"></i>
-                <i class="fas fa-arrow-left"></i>
-                <i class="fas fa-arrow-up"></i>
-            </button>
-            
-            
-<div class="dropdown-buttons-trigger">
-    <button id="dropdown-buttons-trigger" class="btn btn-secondary topbarbtn" aria-label="Download this page"><i
-            class="fas fa-download"></i></button>
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
 
-    <div class="dropdown-buttons">
-        <!-- ipynb file if we had a myst markdown file -->
-        
-        <!-- Download raw file -->
-        <a class="dropdown-buttons" href="../_sources/Lectures/Week8.md"><button type="button"
-                class="btn btn-secondary topbarbtn" title="Download source file" data-toggle="tooltip"
-                data-placement="left">.md</button></a>
-        <!-- Download PDF via print -->
-        <button type="button" id="download-print" class="btn btn-secondary topbarbtn" title="Print to PDF"
-            onClick="window.print()" data-toggle="tooltip" data-placement="left">.pdf</button>
-    </div>
-</div>
-
-            <!-- Source interaction buttons -->
-
-            <!-- Full screen (wrap in <a> to have style consistency -->
-
-<a class="full-screen-button"><button type="button" class="btn btn-secondary topbarbtn" data-toggle="tooltip"
-        data-placement="bottom" onclick="toggleFullScreen()" aria-label="Fullscreen mode"
-        title="Fullscreen mode"><i
-            class="fas fa-expand"></i></button></a>
-
-            <!-- Launch buttons -->
-
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
         </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
 
-        <!-- Table of contents -->
-        <div class="d-none d-md-block col-md-2 bd-toc show">
-            
-            <div class="tocsection onthispage pt-5 pb-3">
-                <i class="fas fa-list"></i> Contents
-            </div>
-            <nav id="bd-toc-nav" aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#a-comment-on-physical-units">
-   8.1. A comment on physical units
-  </a>
- </li>
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#non-radial-schwarzschild-geodesics">
-   8.2. Non-radial Schwarzschild geodesics
-  </a>
- </li>
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#deflection-of-light">
-   8.3. Deflection of light
-  </a>
- </li>
- <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#orbit-precession">
-   8.4. Orbit precession
-  </a>
- </li>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">General relativity</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    General relativity
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Lectures</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Week1.html">1. Week 1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week2.html">2. Week 2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week3.html">3. Week 3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week4.html">4. Week 4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week5.html">5. Week 5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week6.html">6. Week 6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week7.html">7. Week 7</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">8. Week 8</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week9.html">9. Week 9</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week10.html">10. Week 10</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Week11.html">11. Week 11</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="Conventions.html">Conventions</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Changelog</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../Changelog.html">Change log</a></li>
 </ul>
 
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/Lectures/Week8.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Week 8</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-comment-on-physical-units">8.1. A comment on physical units</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#non-radial-schwarzschild-geodesics">8.2. Non-radial Schwarzschild geodesics</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deflection-of-light">8.3. Deflection of light</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#orbit-precession">8.4. Orbit precession</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#effective-potential">8.5. Effective potential</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#photon-sphere">8.5.1. Photon sphere</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#innermost-stable-circular-orbit">8.5.2. Innermost stable circular orbit</a></li>
+</ul>
+</li>
+</ul>
             </nav>
         </div>
     </div>
 </div>
-    <div id="main-content" class="row">
-        <div class="col-12 col-md-9 pl-md-3 pr-md-0">
-        
-              <div>
+
+              
                 
-  <div class="tex2jax_ignore mathjax_ignore section" id="week-8">
-<h1><span class="section-number">8. </span>Week 8<a class="headerlink" href="#week-8" title="Permalink to this headline">¶</a></h1>
-<div class="section" id="a-comment-on-physical-units">
-<h2><span class="section-number">8.1. </span>A comment on physical units<a class="headerlink" href="#a-comment-on-physical-units" title="Permalink to this headline">¶</a></h2>
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="week-8">
+<h1><span class="section-number">8. </span>Week 8<a class="headerlink" href="#week-8" title="Link to this heading">#</a></h1>
+<section id="a-comment-on-physical-units">
+<h2><span class="section-number">8.1. </span>A comment on physical units<a class="headerlink" href="#a-comment-on-physical-units" title="Link to this heading">#</a></h2>
 <p>Let us take a look at the temporal part of the Schwarzschild metric:</p>
 <div class="math notranslate nohighlight">
 \[
-ds^2\sim \left(1-\frac{2M}{r}\right)dt^2\,.
+ds^2\sim -\left(1-\frac{2M}{r}\right)dt^2\,.
 \]</div>
-<p>Since <span class="math notranslate nohighlight">\(ds^2\)</span> has units <span class="math notranslate nohighlight">\((length)^2\)</span> and we need <span class="math notranslate nohighlight">\(\frac{2M}{r}\)</span> needs to be dimensionless (since it is added to <span class="math notranslate nohighlight">\(1\)</span>), then we need to re-insert factors of <span class="math notranslate nohighlight">\(G\)</span> and <span class="math notranslate nohighlight">\(c\)</span> to get proper units.</p>
-<p>We want to find a combination <span class="math notranslate nohighlight">\(G^\alpha c^\beta \frac{M}{r}\)</span> that is dimensionless, where <span class="math notranslate nohighlight">\(M\sim (mass)\)</span> and <span class="math notranslate nohighlight">\(r\sim (lenght)\)</span>. We also have <span class="math notranslate nohighlight">\(G\sim (length)^3(mass)^{-1}(time)^{-2}\)</span> and <span class="math notranslate nohighlight">\(c\sim (length)(time)^{-1}\)</span>. We find that a dimensionless combination is <span class="math notranslate nohighlight">\(\frac{GM}{c^2 r}\)</span>.</p>
+<p>Since <span class="math notranslate nohighlight">\(ds^2\)</span> has units <span class="math notranslate nohighlight">\((length)^2\)</span> and <span class="math notranslate nohighlight">\(\frac{2M}{r}\)</span> needs to be dimensionless (since it is added to <span class="math notranslate nohighlight">\(1\)</span>), then we need to re-insert factors of <span class="math notranslate nohighlight">\(G\)</span> and <span class="math notranslate nohighlight">\(c\)</span> to get proper units.</p>
+<p>We want to find a combination <span class="math notranslate nohighlight">\(G^\alpha c^\beta \frac{M}{r}\)</span> that is dimensionless, where <span class="math notranslate nohighlight">\(M\sim (mass)\)</span> and <span class="math notranslate nohighlight">\(r\sim (length)\)</span>. We also have <span class="math notranslate nohighlight">\(G\sim (length)^3(mass)^{-1}(time)^{-2}\)</span> and <span class="math notranslate nohighlight">\(c\sim (length)(time)^{-1}\)</span>. We find that a dimensionless combination is <span class="math notranslate nohighlight">\(\frac{GM}{c^2 r}\)</span>.</p>
 <p>Before, we defined the Schwarzschild radius <span class="math notranslate nohighlight">\(r_S=2M\)</span> in natural units. Then, in SI units we have</p>
 <div class="math notranslate nohighlight">
 \[
@@ -300,16 +433,17 @@ r_S=\frac{2GM}{c^2}\approx 9\times 10^{-3}m\approx 1cm\,,
 \[
 r_S=\frac{2GM}{c^2}\approx 3\times 10^{3}m\approx 3km\,.
 \]</div>
-</div>
-<div class="section" id="non-radial-schwarzschild-geodesics">
-<h2><span class="section-number">8.2. </span>Non-radial Schwarzschild geodesics<a class="headerlink" href="#non-radial-schwarzschild-geodesics" title="Permalink to this headline">¶</a></h2>
+</section>
+<section id="non-radial-schwarzschild-geodesics">
+<h2><span class="section-number">8.2. </span>Non-radial Schwarzschild geodesics<a class="headerlink" href="#non-radial-schwarzschild-geodesics" title="Link to this heading">#</a></h2>
 <p>We will take a closer look at geodesics for the Schwarzschild solution. We recall that the Lagrangian for this metric is</p>
 <div class="math notranslate nohighlight">
 \[
 L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}+r^2(\dot{\theta}^2+\sin^2\theta \dot{\phi}^2)\,.
 \]</div>
 <p>To simplify our analysis, we will restrict our focus to the equatorial plane geodesics:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture1.png"><img alt="Week8_pictures/week8_picture1.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture1.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture1.png"><img alt="../_images/week8_picture1.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture1.png" style="width: 400px;" />
+</a>
 <p>This is possible because:</p>
 <ul class="simple">
 <li><p>we can rotate the coordinate system such that our initial conditions turn into <span class="math notranslate nohighlight">\(\theta=\frac{\pi}{2}\)</span> and <span class="math notranslate nohighlight">\(\dot{\theta}=0\)</span>.</p></li>
@@ -375,7 +509,7 @@ J^2\left(\frac{du}{d\phi}\right)^2+J^2 u^2=E^2-k+\frac{2Mk}{r}+\frac{2MJ^2}{r^3}
 \[
 \frac{d}{d\phi}\left(\frac{du}{d\phi}\right)^2=2\frac{du}{d\phi}\frac{d^2 u}{d\phi^2}\,,\qquad\qquad \frac{d}{d\phi}u^2=2u\frac{du}{d\phi}\,,
 \]</div>
-<p>tp get</p>
+<p>to get</p>
 <div class="math notranslate nohighlight">
 \[
 2\frac{du}{d\phi}\left(\frac{d^2u}{d\phi^2}+u\right)=\frac{2Mk}{J^2}\frac{du}{d\phi}+6Mu^2\frac{du}{d\phi}\,,
@@ -386,9 +520,9 @@ J^2\left(\frac{du}{d\phi}\right)^2+J^2 u^2=E^2-k+\frac{2Mk}{r}+\frac{2MJ^2}{r^3}
 \frac{d^2u}{d\phi^2}+u=\frac{Mk}{J^2}+3Mu^2\,.
 \]</div>
 <p>The last term on the right-hand side is coming from General Relativity and was not present there in the solution to this problem in Newtonian physics. We will look at some solutions to this equation to study how GR makes revised predictions about solar system physics.</p>
-</div>
-<div class="section" id="deflection-of-light">
-<h2><span class="section-number">8.3. </span>Deflection of light<a class="headerlink" href="#deflection-of-light" title="Permalink to this headline">¶</a></h2>
+</section>
+<section id="deflection-of-light">
+<h2><span class="section-number">8.3. </span>Deflection of light<a class="headerlink" href="#deflection-of-light" title="Link to this heading">#</a></h2>
 <p>We set <span class="math notranslate nohighlight">\(k=0\)</span> in our previous equation so that we get a null geodesic</p>
 <div class="math notranslate nohighlight">
 \[
@@ -405,7 +539,8 @@ J^2\left(\frac{du}{d\phi}\right)^2+J^2 u^2=E^2-k+\frac{2Mk}{r}+\frac{2MJ^2}{r^3}
 u=\frac{1}{b}\sin\phi\,,
 \]</div>
 <p>where <span class="math notranslate nohighlight">\(b\)</span> is a constant that can be interpreted as in the figure below</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture2.png"><img alt="Week8_pictures/week8_picture2.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture2.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture2.png"><img alt="../_images/week8_picture2.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture2.png" style="width: 400px;" />
+</a>
 <p>In this approximation, the ray passes by the object in a straight line, as it would in Newtonian theory.</p>
 <p>Now we can include GR corrections. We re-introduce the <span class="math notranslate nohighlight">\(3Mu^2\)</span> term and expand <span class="math notranslate nohighlight">\(u\)</span> in powers of <span class="math notranslate nohighlight">\(\frac{1}{b}\)</span>:</p>
 <div class="math notranslate nohighlight">
@@ -423,7 +558,8 @@ u=\frac{1}{b}\sin\phi+\frac{1}{b^2}u_2(\phi)+\frac{1}{b^3}u_3(\phi)+\ldots\,.
 \frac{d^2u_2}{d\phi^2}+u_2=3M\sin^2\phi+\mathcal{O}\left(\frac{1}{b}\right)=\frac{3M}{2}(1-\cos(2\phi))+\mathcal{O}\left(\frac{1}{b}\right).
 \]</div>
 <p>We want a solution which is symmetric about <span class="math notranslate nohighlight">\(\phi=\frac{\pi}{2}\)</span>.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture3.png"><img alt="Week8_pictures/week8_picture3.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture3.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture3.png"><img alt="../_images/week8_picture3.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture3.png" style="width: 400px;" />
+</a>
 <p>We do not want to consider the homogeneous equation part of solution (like <span class="math notranslate nohighlight">\(A\sin\phi+B\cos\phi\)</span>), and we just want to focus on a particular solution. We try:</p>
 <div class="math notranslate nohighlight">
 \[
@@ -444,8 +580,9 @@ u_2=\frac{M}{2}(3+\cos(2\phi))\,.
 \[
 u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^3}\right).
 \]</div>
-<p>What does this look like? For <span class="math notranslate nohighlight">\(\phi\)</span> around zero we have <span class="math notranslate nohighlight">\(u_2\approx 2M&gt;0\)</span>, so <span class="math notranslate nohighlight">\(r&lt;\frac{1}{b}\sin\phi\)</span>. For <span class="math notranslate nohighlight">\(\phi=\frac{\pi}{2}\)</span> we have <span class="math notranslate nohighlight">\(u_2\approx M\)</span> so <span class="math notranslate nohighlight">\(r&lt;\frac{1}{b}\sin\phi\)</span> but it is closer to <span class="math notranslate nohighlight">\(\frac{1}{b}\sin\phi\)</span> than near <span class="math notranslate nohighlight">\(\phi=0\)</span>. For <span class="math notranslate nohighlight">\(\phi\approx \pi\)</span>, same as for <span class="math notranslate nohighlight">\(\phi\approx 0\)</span> by symmetry.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture4.png"><img alt="Week8_pictures/week8_picture4.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture4.png" style="width: 400px;" /></a>
+<p>What does this look like? For <span class="math notranslate nohighlight">\(\phi\)</span> around zero we have <span class="math notranslate nohighlight">\(u_2\approx 2M&gt;0\)</span>, so <span class="math notranslate nohighlight">\(r&lt;\frac{b}{\sin\phi}\)</span>. For <span class="math notranslate nohighlight">\(\phi=\frac{\pi}{2}\)</span> we have <span class="math notranslate nohighlight">\(u_2\approx M\)</span> so <span class="math notranslate nohighlight">\(r&lt;\frac{b}{\sin\phi}\)</span> but it is closer to <span class="math notranslate nohighlight">\(\frac{b}{\sin\phi}\)</span> than near <span class="math notranslate nohighlight">\(\phi=0\)</span>. For <span class="math notranslate nohighlight">\(\phi\approx \pi\)</span>, same as for <span class="math notranslate nohighlight">\(\phi\approx 0\)</span> by symmetry.</p>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture4.png"><img alt="../_images/week8_picture4.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture4.png" style="width: 400px;" />
+</a>
 <p>Let <span class="math notranslate nohighlight">\(\delta\)</span> be the total deflection angle. When <span class="math notranslate nohighlight">\(r=\infty\)</span>, we have <span class="math notranslate nohighlight">\(u=0\)</span> and moreover <span class="math notranslate nohighlight">\(\phi\)</span> is small when <span class="math notranslate nohighlight">\(u=0\)</span>. We look at <span class="math notranslate nohighlight">\(\phi\approx 0\)</span> and we set <span class="math notranslate nohighlight">\(u=0\)</span>. Then</p>
 <div class="math notranslate nohighlight">
 \[
@@ -456,13 +593,21 @@ u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^
 \[
 \delta\approx \frac{4M}{b}\,.
 \]</div>
-</div>
-<div class="section" id="orbit-precession">
-<h2><span class="section-number">8.4. </span>Orbit precession<a class="headerlink" href="#orbit-precession" title="Permalink to this headline">¶</a></h2>
+<p>Restoring the units we have <span class="math notranslate nohighlight">\(\delta\approx\frac{4GM}{c^2 b}\)</span>. For a light ray that just grazes the surface of the Sun we take <span class="math notranslate nohighlight">\(\frac{GM}{c^2}\approx 1.48\,km\)</span> and <span class="math notranslate nohighlight">\(b\approx 6.96\times 10^5\,km\)</span>, which gives</p>
+<div class="math notranslate nohighlight">
+\[
+\delta\approx 8.5\times 10^{-6}\,rad\approx 1.75''\,.
+\]</div>
+<p>This is twice the value <span class="math notranslate nohighlight">\(\frac{2GM}{c^2 b}\approx 0.87''\)</span> that one gets in Newtonian gravity by treating light as particles moving with velocity <span class="math notranslate nohighlight">\(c\)</span>. The deflection was first measured during the solar eclipse in 1919, and the result favoured General Relativity.</p>
+</section>
+<section id="orbit-precession">
+<h2><span class="section-number">8.4. </span>Orbit precession<a class="headerlink" href="#orbit-precession" title="Link to this heading">#</a></h2>
 <p>In Newtonian gravity: planets should orbit the Sun following periodic elliptic orbits.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture5.png"><img alt="Week8_pictures/week8_picture5.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture5.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture5.png"><img alt="../_images/week8_picture5.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture5.png" style="width: 400px;" />
+</a>
 <p>However, the orbit of Mercury was observed to rotate (or “precess”) so that it does not just repeat the same path for each period.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture6.png"><img alt="Week8_pictures/week8_picture6.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture6.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture6.png"><img alt="../_images/week8_picture6.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture6.png" style="width: 400px;" />
+</a>
 <p>We will show that General Relativity predicts the correct angle of precession <span class="math notranslate nohighlight">\(\Delta\phi\)</span> for an almost circular orbit.</p>
 <p>To start, consider the orbital equation for a massive orbit</p>
 <div class="math notranslate nohighlight">
@@ -480,7 +625,8 @@ u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^
 u=A\cos\phi+B\sin\phi+\frac{1}{l}\,.
 \]</div>
 <p>Now rotate axes such that</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture7.png"><img alt="Week8_pictures/week8_picture7.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture7.png" style="width: 400px;" /></a>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture7.png"><img alt="../_images/week8_picture7.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture7.png" style="width: 400px;" />
+</a>
 <p>Then the solution is</p>
 <div class="math notranslate nohighlight">
 \[
@@ -513,8 +659,9 @@ u=\frac{1}{l}+w(\phi)\,,
 w=C+D\cos(\Omega\phi)\,,
 \]</div>
 <p>period of <span class="math notranslate nohighlight">\(w\)</span> is <span class="math notranslate nohighlight">\(\frac{2\pi}{\Omega}=2\pi\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\)</span>. Note that our approximation was <span class="math notranslate nohighlight">\(Mu\ll 1\)</span> and our solution is near <span class="math notranslate nohighlight">\(u=\frac{1}{l}\)</span> so we are assuming that <span class="math notranslate nohighlight">\(\frac{M}{l}\ll 1\)</span>.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="Week8_pictures/week8_picture8.png"><img alt="Week8_pictures/week8_picture8.png" class="bg-primary mb-1 align-center" src="Week8_pictures/week8_picture8.png" style="width: 400px;" /></a>
-<p>We can now approximate <span class="math notranslate nohighlight">\(\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\approx 1+\frac{3M}{l}+\mathcal{O}\left(\left(\frac{M}{l}\right)\right)^2\)</span>, and therefore the period is approximately</p>
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture8.png"><img alt="../_images/week8_picture8.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture8.png" style="width: 400px;" />
+</a>
+<p>We can now approximate <span class="math notranslate nohighlight">\(\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\approx 1+\frac{3M}{l}+\mathcal{O}\left(\left(\frac{M}{l}\right)^2\right)\)</span>, and therefore the period is approximately</p>
 <div class="math notranslate nohighlight">
 \[
 2\pi\left(1+\frac{3M}{l}\right)=2\pi+\frac{6\pi M}{l}\,.
@@ -524,8 +671,66 @@ w=C+D\cos(\Omega\phi)\,,
 \[
 \Delta\phi=\frac{6\pi M}{l}\,.
 \]</div>
+<p>Restoring the units we have <span class="math notranslate nohighlight">\(\Delta\phi=\frac{6\pi GM}{c^2 l}\)</span>. The same formula holds for orbits that are not circular, if we take <span class="math notranslate nohighlight">\(l=a(1-e^2)\)</span>, where <span class="math notranslate nohighlight">\(a\)</span> is the semi-major axis and <span class="math notranslate nohighlight">\(e\)</span> is the eccentricity. For Mercury <span class="math notranslate nohighlight">\(a\approx 5.79\times 10^7\,km\)</span> and <span class="math notranslate nohighlight">\(e\approx 0.206\)</span>, so <span class="math notranslate nohighlight">\(l\approx 5.55\times 10^7\,km\)</span> and</p>
+<div class="math notranslate nohighlight">
+\[
+\Delta\phi\approx 5.0\times 10^{-7}\,rad\approx 0.10''\quad\textnormal{per orbit}\,.
+\]</div>
+<p>Mercury completes about <span class="math notranslate nohighlight">\(415\)</span> orbits in a century, which gives <span class="math notranslate nohighlight">\(\approx 43''\)</span> per century. This is exactly the part of the observed precession that could not be explained by the influence of other planets in Newtonian theory.</p>
+</section>
+<section id="effective-potential">
+<h2><span class="section-number">8.5. </span>Effective potential<a class="headerlink" href="#effective-potential" title="Link to this heading">#</a></h2>
+<p>We can learn a lot about the orbits without solving the geodesic equation. Let us rewrite the equation for <span class="math notranslate nohighlight">\(\dot{r}\)</span> as</p>
+<div class="math notranslate nohighlight">
+\[
+\frac{1}{2}\dot{r}^2+V(r)=\frac{1}{2}E^2\,,
+\]</div>
+<p>where</p>
+<div class="math notranslate nohighlight">
+\[
+V(r)=\frac{1}{2}\left(k+\frac{J^2}{r^2}\right)\left(1-\frac{2M}{r}\right)=\frac{k}{2}-\frac{kM}{r}+\frac{J^2}{2r^2}-\frac{MJ^2}{r^3}\,.
+\]</div>
+<p>This is the equation for a particle with unit mass moving in one dimension in the <strong>effective potential</strong> <span class="math notranslate nohighlight">\(V(r)\)</span>. The second and third terms are the Newtonian potential and the centrifugal barrier. The last term is new in General Relativity: it is attractive and dominates at small <span class="math notranslate nohighlight">\(r\)</span>. This means that, unlike in Newtonian gravity, a particle with <span class="math notranslate nohighlight">\(J\neq 0\)</span> can fall into the centre.</p>
+<p>Circular orbits have constant <span class="math notranslate nohighlight">\(r\)</span>, and therefore they are located at <span class="math notranslate nohighlight">\(V'(r)=0\)</span>. They are stable at a minimum of <span class="math notranslate nohighlight">\(V\)</span> and unstable at a maximum.</p>
+<section id="photon-sphere">
+<h3><span class="section-number">8.5.1. </span>Photon sphere<a class="headerlink" href="#photon-sphere" title="Link to this heading">#</a></h3>
+<p>For light we take <span class="math notranslate nohighlight">\(k=0\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{V'(r)=-\frac{J^2}{r^3}+\frac{3MJ^2}{r^4}=0}\quad\Rightarrow\quad\boxed{r=3M}\,.
+\]</div>
+<p>This is a maximum, so light can orbit at <span class="math notranslate nohighlight">\(r=3M\)</span> but the orbit is unstable. Since <span class="math notranslate nohighlight">\(V(3M)=\frac{J^2}{54M^2}\)</span>, a light ray coming from infinity can only pass over the maximum if <span class="math notranslate nohighlight">\(E^2&gt;\frac{J^2}{27M^2}\)</span>. The ratio <span class="math notranslate nohighlight">\(b=\frac{J}{E}\)</span> is the impact parameter, so all light rays with</p>
+<div class="math notranslate nohighlight">
+\[
+b&lt;3\sqrt{3}M
+\]</div>
+<p>are captured. This determines the size of the shadow of a (non-rotating) black hole.</p>
+</section>
+<section id="innermost-stable-circular-orbit">
+<h3><span class="section-number">8.5.2. </span>Innermost stable circular orbit<a class="headerlink" href="#innermost-stable-circular-orbit" title="Link to this heading">#</a></h3>
+<p>For massive particles we take <span class="math notranslate nohighlight">\(k=1\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[
+\boxed{V'(r)=\frac{M}{r^2}-\frac{J^2}{r^3}+\frac{3MJ^2}{r^4}=0}\quad\Rightarrow\quad\boxed{r_\pm=\frac{J^2\pm\sqrt{J^4-12M^2J^2}}{2M}}\,.
+\]</div>
+<p>If <span class="math notranslate nohighlight">\(J^2&gt;12M^2\)</span> then there are two circular orbits: the outer one at <span class="math notranslate nohighlight">\(r_+\)</span> is stable and the inner one at <span class="math notranslate nohighlight">\(r_-\)</span> is unstable. If <span class="math notranslate nohighlight">\(J^2&lt;12M^2\)</span> there are no circular orbits at all. At <span class="math notranslate nohighlight">\(J^2=12M^2\)</span> the two orbits merge at</p>
+<div class="math notranslate nohighlight">
+\[
+r=\frac{J^2}{2M}=6M\,.
+\]</div>
+<p>This is the <strong>innermost stable circular orbit</strong> (ISCO). In Newtonian gravity stable circular orbits exist for any radius.</p>
+<div class="warning admonition">
+<p class="admonition-title">Exercise</p>
+<p>Show that a particle on the innermost stable circular orbit has <span class="math notranslate nohighlight">\(E^2=\frac{8}{9}\)</span>. Since a particle at rest at infinity has <span class="math notranslate nohighlight">\(E=1\)</span>, conclude that matter slowly spiralling in to this orbit can release about <span class="math notranslate nohighlight">\(6\%\)</span> of its rest mass energy.</p>
 </div>
+<div class="warning admonition">
+<p class="admonition-title">Exercise</p>
+<p>Show that for a circular orbit of a massive particle <span class="math notranslate nohighlight">\(\left(\frac{d\phi}{dt}\right)^2=\frac{M}{r^3}\)</span>, which has the same form as Kepler’s third law.</p>
+<p>Hint: use the Euler-Lagrange equation for <span class="math notranslate nohighlight">\(r\)</span> with <span class="math notranslate nohighlight">\(\dot{r}=\ddot{r}=0\)</span>.</p>
 </div>
+</section>
+</section>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -539,7 +744,7 @@ w=C+D\cos(\Omega\phi)\,,
             mode: "python"
         },
         kernelOptions: {
-            kernelName: "python3",
+            name: "python3",
             path: "./Lectures"
         },
         predefinedOutput: true
@@ -547,46 +752,113 @@ w=C+D\cos(\Omega\phi)\,,
     </script>
     <script>kernelName = 'python3'</script>
 
-              </div>
+                </article>
               
-        
-            <!-- Previous / next buttons -->
-<div class='prev-next-area'> 
-    <a class='left-prev' id="prev-link" href="Week7.html" title="previous page">
-        <i class="fas fa-angle-left"></i>
-        <div class="prev-next-info">
-            <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title"><span class="section-number">7. </span>Week 7</p>
-        </div>
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="Week7.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><span class="section-number">7. </span>Week 7</p>
+      </div>
     </a>
-    <a class='right-next' id="next-link" href="Week9.html" title="next page">
-    <div class="prev-next-info">
+    <a class="right-next"
+       href="Week9.html"
+       title="next page">
+      <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
         <p class="prev-next-title"><span class="section-number">9. </span>Week 9</p>
-    </div>
-    <i class="fas fa-angle-right"></i>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
-        
-        </div>
-    </div>
-    <footer class="footer">
-    <div class="container">
-      <p>
-        
-          By Tomasz Lukowski<br/>
-        
-            &copy; Copyright 2021.<br/>
-      </p>
-    </div>
-  </footer>
-</main>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-      </div>
-    </div>
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-comment-on-physical-units">8.1. A comment on physical units</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#non-radial-schwarzschild-geodesics">8.2. Non-radial Schwarzschild geodesics</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deflection-of-light">8.3. Deflection of light</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#orbit-precession">8.4. Orbit precession</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#effective-potential">8.5. Effective potential</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#photon-sphere">8.5.1. Photon sphere</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#innermost-stable-circular-orbit">8.5.2. Innermost stable circular orbit</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
   
-  <script src="../_static/js/index.be7d3bbb2ef33a8344ce.js"></script>
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tomasz Lukowski
+</p>
 
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
   </body>
 </html>

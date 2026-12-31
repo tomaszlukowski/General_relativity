@@ -8,7 +8,7 @@ $$
 x'^\mu=\Lambda^\mu_{\,\,\nu}x^\nu\,.
 $$
 
-```{image} ../Week3_pictures/week3_picture1.png
+```{image} Week3_pictures/week3_picture1.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -26,10 +26,10 @@ $$
 \omega'_{\mu}=(\Lambda^{-1})^\nu_{\,\,\mu}\omega_\nu\,,
 $$
 
-such that the contraction $v^\mu\omega_\nu$ is invariant, i.e. $v'^\mu\omega'_\mu=v^\mu\omega_\mu$:
+such that the contraction $v^\mu\omega_\mu$ is invariant, i.e. $v'^\mu\omega'_\mu=v^\mu\omega_\mu$:
 
 $$
-v'^\mu\omega'_\mu=(\Lambda^\mu_{\,\,\nu}v^\nu)((\Lambda^{-1})^\lambda_{\,\,\mu}\omega_\lambda)=(\Lambda^{-1})^\lambda_{\,\,\mu}\Lambda^\mu_{\,\,\nu} v^\mu\omega_\lambda=\delta^\lambda_\nu v^\nu\omega_\lambda=v^\lambda \omega_\lambda\,.
+v'^\mu\omega'_\mu=(\Lambda^\mu_{\,\,\nu}v^\nu)((\Lambda^{-1})^\lambda_{\,\,\mu}\omega_\lambda)=(\Lambda^{-1})^\lambda_{\,\,\mu}\Lambda^\mu_{\,\,\nu} v^\nu\omega_\lambda=\delta^\lambda_\nu v^\nu\omega_\lambda=v^\lambda \omega_\lambda\,.
 $$
 
 When tensors with more indices are considered, they transform with one factor $\Lambda^\mu_{\,\,\nu}$ for each upper index and one factor $(\Lambda^{-1})^\kappa_{\,\,\nu}$ for each lower index. As a simple example, let us take a rank-2  tensor $T^\mu_{\,\,\,\nu}$. Then
@@ -53,7 +53,7 @@ $$
 \eta_{\mu\nu}=(\Lambda^{-1})^\lambda_{\,\,\mu}(\Lambda^{-1})^\kappa_{\,\,\nu}\eta_{\lambda\kappa}\,.
 $$
 
-These two features will no longer be true when we generalise to general coordinate trnasformations.
+These two features will no longer be true when we generalise to general coordinate transformations.
 
 ## General coordinate transformations
 
@@ -61,7 +61,7 @@ We would like to write the laws of physics in a way that makes no reference to t
 
 Let us consider a simple example of two-dimensional polar coordinates:
 
-```{image} ../Week3_pictures/week3_picture2.png
+```{image} Week3_pictures/week3_picture2.png
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -79,7 +79,7 @@ $$
 \delta s^2=\delta_{ij}\delta x^i\delta x^j\,.
 $$
 
-A natural question is what happens if we try to rewrite this expresions in $(r,\theta)$ polar coordinates? To do that, we can use the chain rule to find:
+A natural question is what happens if we try to rewrite this expression in $(r,\theta)$ polar coordinates? To do that, we can use the chain rule to find:
 
 $$
 \begin{align*}
@@ -112,10 +112,10 @@ $$
 this leads to the following relation:
 
 $$
-\begin{pmatrix} \delta x\\\delta y\end{pmatrix}=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}\begin{pmatrix} \delta r\\\delta \theta\end{pmatrix}.
+\begin{pmatrix} \delta x\\\delta y\end{pmatrix}=\begin{pmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{pmatrix}\begin{pmatrix} \delta r\\\delta \theta\end{pmatrix}.
 $$
 
-If we denote by $J=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$, then we can write
+If we denote by $J=\begin{pmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{pmatrix}$, then we can write
 
 $$
 \begin{align*}
@@ -125,7 +125,7 @@ $$
 \end{align*}
 $$
 
-It is not the flat metric in $(r,\theta)$-variables because of the $r^2$ term in front of $\delta \theta^2$. Using index notation this can be written as:
+This still describes flat space, but in curvilinear coordinates: because of the $r^2$ term in front of $\delta \theta^2$, the components of the metric are no longer given by the identity matrix. Using index notation this can be written as:
 
 $$
 \delta s^2=g'_{ij}\delta x'^i\delta x'^j\,,
@@ -141,7 +141,7 @@ $$
 
 We can give an interpretation to the calculations above. We are used to thinking of polar coordinates like this:
 
-```{image} ../Week3_pictures/week3_picture3.png
+```{image} Week3_pictures/week3_picture3.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -149,7 +149,7 @@ We can give an interpretation to the calculations above. We are used to thinking
 
 But we could simply look at a plane with axes $r$ and $\theta$
 
-```{image} ../Week3_pictures/week3_picture4.png
+```{image} Week3_pictures/week3_picture4.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -157,7 +157,7 @@ But we could simply look at a plane with axes $r$ and $\theta$
 
 This plane also describes the geometry of the usual $(x,y)$ plane so long as we use $\delta s^2=\delta r^2+r^2\delta\theta^2$ to define the notion of distance (the metric)!
 
-In any coordinates we can write $\delta s^2=g_{ij}\delta x^i\delta^j$, where we call $\delta s^2$ the **line element** and $g_{ij}$ are the components of the **metric tensor**.
+In any coordinates we can write $\delta s^2=g_{ij}\delta x^i\delta x^j$, where we call $\delta s^2$ the **line element** and $g_{ij}$ are the components of the **metric tensor**.
 
 If we now consider two sets of general coordinates $x^i$ and $x'^i$ then a change of coordinates can be written in general form as:
 
@@ -173,7 +173,7 @@ $$
 
 Another example is given by a two-sphere with radius $R$ in $\mathbb{R}^3$. We will use spherical polar coordinates $(\theta,\phi)$ (there are two coordinates as this is a two-dimensional surface).
 
-```{image} ../Week3_pictures/week3_picture7.png
+```{image} Week3_pictures/week3_picture7.png
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -219,7 +219,7 @@ is the metric that we were looking for.
 
 In Cartesian coordinates we have the usual basis vectors $\hat{e}_x$ and $\hat{e}_y$:
 
-```{image} ../Week3_pictures/week3_picture5.png
+```{image} Week3_pictures/week3_picture5.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -227,7 +227,7 @@ In Cartesian coordinates we have the usual basis vectors $\hat{e}_x$ and $\hat{e
 
 If we increase the $x$-coordinate by $\delta x$ then we need to move by vector $\hat{e}_x \delta x$. Can we do the same thing in polar coordinates?
 
-```{image} ../Week3_pictures/week3_picture6.png
+```{image} Week3_pictures/week3_picture6.png
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -243,7 +243,7 @@ $$
 Given a vector $\vec{v}$ at the point $(x,y)$ (or polar coordinates $(r,\theta)$) we can expand it either in terms of $\hat{e}_x$ and $\hat{e}_y$, or in terms of $\hat{e}_r$ and $\hat{e}_\theta$:
 
 $$
-\vec{v}=v_x \hat{e}_y+v_x \hat{e}_y=v_r \hat{e}_r+v_\theta \hat{e}_\theta\,,
+\vec{v}=v_x \hat{e}_x+v_y \hat{e}_y=v_r \hat{e}_r+v_\theta \hat{e}_\theta\,,
 $$
 
 which in the matrix form is
@@ -276,13 +276,13 @@ $$
 \frac{\partial x'^\mu}{\partial x^\nu}\frac{\partial x^\nu}{\partial x'^\lambda}=\frac{\partial x'^\mu}{\partial x'^\lambda}=\delta^\mu_{\lambda}\,,
 $$
 
-so $\frac{\partial x^\mu}{\partial x'^\nu}$ and $\frac{\partial x'^\mu}{\partial x^\nu}$ are inverses. In other words, if we want to invert the the vector transformation formula [](eq_vector_transform) then we get
+so $\frac{\partial x^\mu}{\partial x'^\nu}$ and $\frac{\partial x'^\mu}{\partial x^\nu}$ are inverses. In other words, if we want to invert the vector transformation formula [](eq_vector_transform) then we get
 
 $$
 v'^\mu=\frac{\partial x'^\mu}{\partial x^\nu}v^\nu\,.
 $$
 
-If we have $v^\mu(x)$ and $v'^\mu(x')$ satysfying the formula above, then $v^\mu(x)$ is a **vector field**.
+If we have $v^\mu(x)$ and $v'^\mu(x')$ satisfying the formula above, then $v^\mu(x)$ is a **vector field**.
 
 
 
@@ -299,7 +299,7 @@ which means that $x'^\mu$ is some function which gives $x'^\mu$ for a given poin
 As a familiar example let us take the two-dimensional Euclidean space parametrised with $(x,y)$ or $(r,\theta)$ and then these functions are:
 
 $$
-\begin{cases}x=r\cos\theta\,,\\y=r\sin\theta\,,\end{cases}\qquad\qquad \begin{cases}r=\sqrt{x^2+y^2}\,,\\\theta=\tan^{-1}\left(\frac{x}{y}\right)\,.\end{cases}
+\begin{cases}x=r\cos\theta\,,\\y=r\sin\theta\,,\end{cases}\qquad\qquad \begin{cases}r=\sqrt{x^2+y^2}\,,\\\theta=\tan^{-1}\left(\frac{y}{x}\right)\,.\end{cases}
 $$
 
 We can then construct the matrices:
@@ -318,7 +318,7 @@ v'^\mu(x')=\frac{\partial x'^\mu}{\partial x^\nu}\Big|_x v^\nu(x)\,.
 $$
 ```
 
-```{image} ../Week3_pictures/week3_picture8.png
+```{image} Week3_pictures/week3_picture8.png
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -379,7 +379,7 @@ Therefore, given a vector $v^\mu$, the derivative of $\phi$ along $v^\mu$, that 
 $T^{\mu_1\ldots\mu_m}_{\nu_1\ldots\nu_n}$ is a tensor if
 
 $$
-T'^{\mu_1\ldots\mu_m}_{\nu_1\ldots\nu_n}=\left(\frac{\partial x'^{\mu_1}}{\partial x^{\lambda_1}}\ldots\frac{\partial x'^{\mu_m}}{\partial x^{\lambda_m}}\right)\left(\frac{\partial x^{\kappa_1}}{\partial x'^{\nu_1}}\ldots\frac{\partial x^{\kappa_m}}{\partial x'^{\nu_m}}\right)T^{\lambda_1\ldots\lambda_m}_{\kappa_1\ldots\kappa_n}\,.
+T'^{\mu_1\ldots\mu_m}_{\nu_1\ldots\nu_n}=\left(\frac{\partial x'^{\mu_1}}{\partial x^{\lambda_1}}\ldots\frac{\partial x'^{\mu_m}}{\partial x^{\lambda_m}}\right)\left(\frac{\partial x^{\kappa_1}}{\partial x'^{\nu_1}}\ldots\frac{\partial x^{\kappa_n}}{\partial x'^{\nu_n}}\right)T^{\lambda_1\ldots\lambda_m}_{\kappa_1\ldots\kappa_n}\,.
 $$
 
 ```
@@ -399,7 +399,7 @@ $$
 is invariant since
 
 $$
-\delta'^{\mu}_\nu=\frac{\partial x'^\mu}{\partial x^\lambda}\frac{\partial x^\kappa}{\partial x'^\nu}\delta^\lambda_\kappa=\frac{\partial x'^\mu}{\partial x^\lambda}\frac{\partial x^\lambda}{\partial x'^\nu}=\frac{\partial x'^\mu}{\partial x^\nu}=\delta^\mu_\nu\,.
+\delta'^{\mu}_\nu=\frac{\partial x'^\mu}{\partial x^\lambda}\frac{\partial x^\kappa}{\partial x'^\nu}\delta^\lambda_\kappa=\frac{\partial x'^\mu}{\partial x^\lambda}\frac{\partial x^\lambda}{\partial x'^\nu}=\frac{\partial x'^\mu}{\partial x'^\nu}=\delta^\mu_\nu\,.
 $$
 
 This is the same reason why $v^\mu \omega_\mu$ is invariant!
@@ -426,7 +426,7 @@ $$
 \end{align*}
 $$
 
-Furthermore, any tensor can be decomposed into its symmetric and antisymmetrix part
+Furthermore, any tensor can be decomposed into its symmetric and antisymmetric parts
 
 $$
 T_{\mu\nu}=T_{[\mu\nu]}+T_{(\mu\nu)}\,.
@@ -454,7 +454,7 @@ If we antisymmetrise a symmetric tensor, we get zero. Also, if we contract symme
 
 For example: if $A_{\,\,\mu\nu}^{\lambda}=A_{\,\,[\mu\nu]}^{\lambda}$ and $B^{\mu\nu\lambda}=B^{(\mu\nu\lambda)}$ then $B^{\mu\nu\lambda}A_{\,\,\nu\lambda}^\kappa=0$.
 
-Moreover, if we antisymmetrise the indices of a tensor that is already symmetric in these indices then we also get zero. For example, of $g_{\mu\nu}=g_{(\mu\nu)}$ the $g_{\mu\nu}=\frac{1}{2}\left(g_{\mu\nu}-g_{\nu\mu}\right)=\frac{1}{2}\left(g_{\mu\nu}-g_{\mu\nu}\right)=0$.
+Moreover, if we antisymmetrise the indices of a tensor that is already symmetric in these indices then we also get zero. For example, if $g_{\mu\nu}=g_{(\mu\nu)}$ then $g_{[\mu\nu]}=\frac{1}{2}\left(g_{\mu\nu}-g_{\nu\mu}\right)=\frac{1}{2}\left(g_{\mu\nu}-g_{\mu\nu}\right)=0$.
 
 We conclude this section with an important statement that will be used later in these lectures:
 
@@ -465,7 +465,7 @@ If we have $A\cdot B=C$ where $C$ is a tensor for any tensor $B$ then this impli
 
 ## Metric tensor
 
-A rank-two covariant tensor $g_{\mu\nu}$ can define a metric tensor if it satisfies the folllowing two properties:
+A rank-two covariant tensor $g_{\mu\nu}$ can define a metric tensor if it satisfies the following two properties:
 - it is symmetric $g_{\mu\nu}=g_{\nu\mu}=g_{(\mu\nu)}$,
 - it is non-degenerate $\det g_{\mu\nu}\neq0$.
 
@@ -487,13 +487,13 @@ To be more precise, we should also insist that $g_{\mu\nu}$ has fixed *signature
 
 The requirement $\det(g_{\mu\nu})\neq 0$ implies that the inverse matrix exists, which gives a tensor written as $(g^{-1})^{\mu\nu}=g^{\mu\nu}$. Since $g^{\mu\nu}g_{\nu\lambda}=\delta^\mu_{\,\,\lambda}$, then $g^{\mu\nu}$ is also a tensor.
 
-As in Special Relativity, we can raise and lower indices with $g_{\mu\nu}$ and $g^{\mu\nu}$. For example: if we have $T_{\mu\nu}$ then $T^{\mu}_{\,\,\nu}=g^{\mu\lambda}T_{\lambda\nu}$, and similarly we have for example $X_{\mu\nu\lambda}=g_{\mu\kappa}X^\kappa_{\,\,\nu\lambda}$. Because $g_{\mu\nu}$, $g^{\mu\nu}$ and $T_{\mu\nu}$ are tensors then also $T^{\mu}_{\,\,\nu}$ defines as a contraction is also a tensor.
+As in Special Relativity, we can raise and lower indices with $g_{\mu\nu}$ and $g^{\mu\nu}$. For example: if we have $T_{\mu\nu}$ then $T^{\mu}_{\,\,\nu}=g^{\mu\lambda}T_{\lambda\nu}$, and similarly we have for example $X_{\mu\nu\lambda}=g_{\mu\kappa}X^\kappa_{\,\,\nu\lambda}$. Because $g_{\mu\nu}$, $g^{\mu\nu}$ and $T_{\mu\nu}$ are tensors then also $T^{\mu}_{\,\,\nu}$ defined as a contraction is also a tensor.
 
 ## Finite distances/intervals
 
 Suppose we have a (curved) path with parameter $\lambda$:
 
-```{image} ../Week3_pictures/week3_picture9.png
+```{image} Week3_pictures/week3_picture9.png
 :class: bg-primary mb-1
 :width: 500px
 :align: center

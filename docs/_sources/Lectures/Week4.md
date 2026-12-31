@@ -19,7 +19,7 @@ $$
 \end{align*}
 $$
 
-where we can see that the second term transforms as we would expect from a $(1,1)$-tensor. However, the first term does not, and therefore the derivative $\partial_\mu V^\nu$ in **not** a tensor.
+where we can see that the second term transforms as we would expect from a $(1,1)$-tensor. However, the first term does not, and therefore the derivative $\partial_\mu V^\nu$ is **not** a tensor.
 
 Similarly, we find that if $\omega_\mu$ is a covector, then $\partial_\mu\omega_\nu$ is not a tensor.
 
@@ -32,7 +32,7 @@ $$
 However, if we set $A_{\mu\nu}=\partial_\mu\omega_\nu-\partial_\nu\omega_\mu=2\partial_{[\mu}\omega_{\nu]}$ then since the partial derivatives commute
 
 $$
-\frac{\partial^2 x^\lambda}{\partial x'^{[\mu]}\partial x'^{\nu]}}=0\,,
+\frac{\partial^2 x^\lambda}{\partial x'^{[\mu}\partial x'^{\nu]}}=0\,,
 $$
 
 this means that the unwanted term cancels out and we conclude that $\partial_{[\mu}\omega_{\nu]}$ defines a tensor.
@@ -60,7 +60,7 @@ $$
 \end{align*}
 $$
 
-The covariant derivative have similar proporties to the ordinary derivative. In particular, it is a linear operation and satisfies the Leibnitz product rule:
+The covariant derivative has similar properties to the ordinary derivative. In particular, it is a linear operation and satisfies the Leibniz product rule:
 
 $$
 \nabla_{\mu}(T S)=(\nabla_{\mu}T) S+T \nabla_{\mu}S\,.
@@ -79,7 +79,7 @@ In all these expression, $\Gamma_{\mu\,\,\,\lambda}^{\,\,\,\nu}$ is a **connecti
 
 Check that $\nabla_{\mu} \delta^\nu_{\,\,\,\lambda}=0$.
 ```
-It is important to note that $\Gamma_{\mu\,\,\,\lambda}^{\,\,\,\nu}$ in **not** a tensor!
+It is important to note that $\Gamma_{\mu\,\,\,\lambda}^{\,\,\,\nu}$ is **not** a tensor!
 
 ## Christoffel symbols
 
@@ -94,7 +94,7 @@ We will later see why this is geometrically a natural choice.
 Consider an arbitrary connection $\Gamma_{\mu\,\,\,\lambda}^{\,\,\,\nu}$. We can check a few properties of it. For example by demanding that $A_{\mu\nu}=\partial_\mu\omega_\nu-\partial_\nu\omega_\mu$ is a tensor, as we checked above, we would like to have that $A_{\mu\nu}=\nabla_\mu\omega_\nu-\nabla_\nu\omega_\mu$.
 
 $$
-\nabla_\mu\omega_\nu-\nabla_\nu\omega_\mu=\left(\partial_\mu\omega_\nu-\Gamma_{\mu\,\,\,\nu}^{\,\,\,\lambda}\omega_\lambda\right)-\left(\partial_\nu\omega_\mu-\Gamma_{\nu\,\,\,\mu}^{\,\,\,\lambda}\omega_\lambda\right)=\left(\partial_\mu\omega_\nu-\partial_\nu\omega_\mu\right)-\left(\Gamma_{\nu\,\,\,\mu}^{\,\,\,\lambda}\omega_\lambda-\Gamma_{\mu\,\,\,\nu}^{\,\,\,\lambda}\omega_\lambda\right)\,.
+\nabla_\mu\omega_\nu-\nabla_\nu\omega_\mu=\left(\partial_\mu\omega_\nu-\Gamma_{\mu\,\,\,\nu}^{\,\,\,\lambda}\omega_\lambda\right)-\left(\partial_\nu\omega_\mu-\Gamma_{\nu\,\,\,\mu}^{\,\,\,\lambda}\omega_\lambda\right)=\left(\partial_\mu\omega_\nu-\partial_\nu\omega_\mu\right)-\left(\Gamma_{\mu\,\,\,\nu}^{\,\,\,\lambda}\omega_\lambda-\Gamma_{\nu\,\,\,\mu}^{\,\,\,\lambda}\omega_\lambda\right)\,.
 $$
 
 So to get $(\nabla_\mu\omega_\nu-\nabla_\nu\omega_\mu)=\left(\partial_\mu\omega_\nu-\partial_\nu\omega_\mu\right)$ we need to have that the connection elements are symmetric:
@@ -106,7 +106,7 @@ $$
 We would also like $\nabla_\mu$ to commute with the raising and lowering indices using the metric tensor $g_{\mu\nu}$ and $g^{\mu\nu}$. For example
 
 $$
-\nabla_\mu v_\nu=\nabla_\mu(g_{\nu\lambda}v^\lambda)=(\nabla_\mu g_{\nu\lambda})v^\lambda+g_{\nu\lambda}(\nabla_\mu v^\nu)\,.
+\nabla_\mu v_\nu=\nabla_\mu(g_{\nu\lambda}v^\lambda)=(\nabla_\mu g_{\nu\lambda})v^\lambda+g_{\nu\lambda}(\nabla_\mu v^\lambda)\,.
 $$
 
 This implies that $\nabla_\mu g_{\nu\lambda}=0$.
@@ -114,12 +114,12 @@ This implies that $\nabla_\mu g_{\nu\lambda}=0$.
 ```{admonition} Properties of connection
 :class: tip
 
-We require that any connection possesses the following properties
+A general connection need not have either of the following properties, but in this course we require both:
 - $\Gamma_{\mu\,\,\,\nu}^{\,\,\,\lambda}=\Gamma_{\nu\,\,\,\mu}^{\,\,\,\lambda}$  (symmetry),
 - $\nabla_\mu g_{\nu\lambda}=0$ (metric compatibility).
 ```
 
-One can show that the Christoffel symbols satisfy both requirements.
+One can show that the Christoffel symbols satisfy both requirements, and that they are the *unique* connection which does.
 
 ```{admonition} Exercise
 :class: Warning
@@ -160,7 +160,7 @@ $$
 
 This means that it is sufficient to find a single tensor $R$ to know what is the action of the commutator of covariant derivatives on any tensor.
 
-We claim that for the Levi-Civita tensor, the Riemann tensor takes the following form:
+We claim that for the Levi-Civita connection, the Riemann tensor takes the following form:
 
 $$
 R_{\mu\nu\,\,\,\kappa}^{\,\,\,\,\,\,\lambda}=\partial_\mu \Gamma_{\nu\,\,\,\kappa}^{\,\,\,\lambda}-\partial_\nu \Gamma_{\mu\,\,\,\kappa}^{\,\,\,\lambda}+ \Gamma_{\mu\,\,\,\rho}^{\,\,\,\lambda}\Gamma_{\nu\,\,\,\kappa}^{\,\,\,\rho}-\Gamma_{\nu\,\,\,\rho}^{\,\,\,\lambda}\Gamma_{\mu\,\,\,\kappa}^{\,\,\,\rho}\,,
@@ -225,7 +225,7 @@ $$
 R_{ij\,\,\,l}^{\,\,\,\,\,k}=\partial_i \Gamma_{j\,\,\, l}^{\,\,k}-\partial_j \Gamma_{i\,\,\, l}^{\,\,k}+\Gamma_{i\,\,\, m}^{\,\,k}\Gamma_{j\,\,\, l}^{\,\,m}-\Gamma_{j\,\,\, m}^{\,\,k}\Gamma_{i\,\,\, l}^{\,\,m}\,.
 $$
 
-Since $R_{ij\,\,\,l}^{\,\,\,\,\,k}$ is antisymmetric with respect to the first two indices, then we need to take $i\neq j$ to get a non-zero result. Next week we also see the the tensor $R_{ijkl}$ is antisymmetric with respect to the last two indices. Since the metric of the two sphere is diagonal, it means that we need to take $k\neq l$ as well. Therefore the only non-trivial element of the Riemann tensor is $R_{\theta\phi\,\,\,\phi}^{\,\,\,\,\,\,\theta}$:
+Since $R_{ij\,\,\,l}^{\,\,\,\,\,k}$ is antisymmetric with respect to the first two indices, then we need to take $i\neq j$ to get a non-zero result. Next week we also see that the tensor $R_{ijkl}$ is antisymmetric with respect to the last two indices. Since the metric of the two sphere is diagonal, it means that we need to take $k\neq l$ as well. Therefore the only non-trivial element of the Riemann tensor is $R_{\theta\phi\,\,\,\phi}^{\,\,\,\,\,\,\theta}$:
 
 $$
 \begin{align*}
@@ -278,4 +278,4 @@ $$
 R=g^{\theta\theta}R_{\theta\theta}+g^{\phi\phi}R_{\phi\phi}=R_0^{-2}\sin^{-2}\theta \cdot \sin^2\theta+R_0^{-2}\cdot 1=\frac{2}{R_0^2}\,.
 $$
 
-We get that the curvature (Ricci scalar) for the two-sphere is inverse-proportional to the radius of the sphere which is an expected result: the larger the radius, the smaller the curvature, and vice versa.
+We get that the curvature (Ricci scalar) for the two-sphere is inversely proportional to the square of the radius of the sphere which is an expected result: the larger the radius, the smaller the curvature, and vice versa.

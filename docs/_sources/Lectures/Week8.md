@@ -5,12 +5,12 @@
 Let us take a look at the temporal part of the Schwarzschild metric:
 
 $$
-ds^2\sim \left(1-\frac{2M}{r}\right)dt^2\,.
+ds^2\sim -\left(1-\frac{2M}{r}\right)dt^2\,.
 $$
 
-Since $ds^2$ has units $(length)^2$ and we need $\frac{2M}{r}$ needs to be dimensionless (since it is added to $1$), then we need to re-insert factors of $G$ and $c$ to get proper units.
+Since $ds^2$ has units $(length)^2$ and $\frac{2M}{r}$ needs to be dimensionless (since it is added to $1$), then we need to re-insert factors of $G$ and $c$ to get proper units.
 
-We want to find a combination $G^\alpha c^\beta \frac{M}{r}$ that is dimensionless, where $M\sim (mass)$ and $r\sim (lenght)$. We also have $G\sim (length)^3(mass)^{-1}(time)^{-2}$ and $c\sim (length)(time)^{-1}$. We find that a dimensionless combination is $\frac{GM}{c^2 r}$.
+We want to find a combination $G^\alpha c^\beta \frac{M}{r}$ that is dimensionless, where $M\sim (mass)$ and $r\sim (length)$. We also have $G\sim (length)^3(mass)^{-1}(time)^{-2}$ and $c\sim (length)(time)^{-1}$. We find that a dimensionless combination is $\frac{GM}{c^2 r}$.
 
 Before, we defined the Schwarzschild radius $r_S=2M$ in natural units. Then, in SI units we have
 
@@ -42,7 +42,7 @@ $$
 
 To simplify our analysis, we will restrict our focus to the equatorial plane geodesics:
 
-```{image} ../Week8_pictures/week8_picture1.png
+```{image} Week8_pictures/week8_picture1.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -118,7 +118,7 @@ $$
 \frac{d}{d\phi}\left(\frac{du}{d\phi}\right)^2=2\frac{du}{d\phi}\frac{d^2 u}{d\phi^2}\,,\qquad\qquad \frac{d}{d\phi}u^2=2u\frac{du}{d\phi}\,,
 $$
 
-tp get
+to get
 
 $$
 2\frac{du}{d\phi}\left(\frac{d^2u}{d\phi^2}+u\right)=\frac{2Mk}{J^2}\frac{du}{d\phi}+6Mu^2\frac{du}{d\phi}\,,
@@ -154,7 +154,7 @@ $$
 
 where $b$ is a constant that can be interpreted as in the figure below
 
-```{image} ../Week8_pictures/week8_picture2.png
+```{image} Week8_pictures/week8_picture2.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -182,7 +182,7 @@ $$
 
 We want a solution which is symmetric about $\phi=\frac{\pi}{2}$.
 
-```{image} ../Week8_pictures/week8_picture3.png
+```{image} Week8_pictures/week8_picture3.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -212,9 +212,9 @@ $$
 u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^3}\right).
 $$
 
-What does this look like? For $\phi$ around zero we have $u_2\approx 2M>0$, so $r<\frac{1}{b}\sin\phi$. For $\phi=\frac{\pi}{2}$ we have $u_2\approx M$ so $r<\frac{1}{b}\sin\phi$ but it is closer to $\frac{1}{b}\sin\phi$ than near $\phi=0$. For $\phi\approx \pi$, same as for $\phi\approx 0$ by symmetry.
+What does this look like? For $\phi$ around zero we have $u_2\approx 2M>0$, so $r<\frac{b}{\sin\phi}$. For $\phi=\frac{\pi}{2}$ we have $u_2\approx M$ so $r<\frac{b}{\sin\phi}$ but it is closer to $\frac{b}{\sin\phi}$ than near $\phi=0$. For $\phi\approx \pi$, same as for $\phi\approx 0$ by symmetry.
 
-```{image} ../Week8_pictures/week8_picture4.png
+```{image} Week8_pictures/week8_picture4.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -232,11 +232,19 @@ $$
 \delta\approx \frac{4M}{b}\,.
 $$
 
+Restoring the units we have $\delta\approx\frac{4GM}{c^2 b}$. For a light ray that just grazes the surface of the Sun we take $\frac{GM}{c^2}\approx 1.48\,km$ and $b\approx 6.96\times 10^5\,km$, which gives
+
+$$
+\delta\approx 8.5\times 10^{-6}\,rad\approx 1.75''\,.
+$$
+
+This is twice the value $\frac{2GM}{c^2 b}\approx 0.87''$ that one gets in Newtonian gravity by treating light as particles moving with velocity $c$. The deflection was first measured during the solar eclipse in 1919, and the result favoured General Relativity.
+
 ## Orbit precession
 
 In Newtonian gravity: planets should orbit the Sun following periodic elliptic orbits.
 
-```{image} ../Week8_pictures/week8_picture5.png
+```{image} Week8_pictures/week8_picture5.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -244,7 +252,7 @@ In Newtonian gravity: planets should orbit the Sun following periodic elliptic o
 
 However, the orbit of Mercury was observed to rotate (or "precess") so that it does not just repeat the same path for each period.
 
-```{image} ../Week8_pictures/week8_picture6.png
+```{image} Week8_pictures/week8_picture6.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -272,7 +280,7 @@ $$
 
 Now rotate axes such that
 
-```{image} ../Week8_pictures/week8_picture7.png
+```{image} Week8_pictures/week8_picture7.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -318,13 +326,13 @@ $$
 
 period of $w$ is $\frac{2\pi}{\Omega}=2\pi\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}$. Note that our approximation was $Mu\ll 1$ and our solution is near $u=\frac{1}{l}$ so we are assuming that $\frac{M}{l}\ll 1$.
 
-```{image} ../Week8_pictures/week8_picture8.png
+```{image} Week8_pictures/week8_picture8.png
 :class: bg-primary mb-1
 :width: 400px
 :align: center
 ```
 
-We can now approximate $\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\approx 1+\frac{3M}{l}+\mathcal{O}\left(\left(\frac{M}{l}\right)\right)^2$, and therefore the period is approximately
+We can now approximate $\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\approx 1+\frac{3M}{l}+\mathcal{O}\left(\left(\frac{M}{l}\right)^2\right)$, and therefore the period is approximately
 
 $$
 2\pi\left(1+\frac{3M}{l}\right)=2\pi+\frac{6\pi M}{l}\,.
@@ -335,3 +343,75 @@ This means that the angle $\phi$ must increase by $2\pi+\Delta\phi$ before it ge
 $$
 \Delta\phi=\frac{6\pi M}{l}\,.
 $$
+
+Restoring the units we have $\Delta\phi=\frac{6\pi GM}{c^2 l}$. The same formula holds for orbits that are not circular, if we take $l=a(1-e^2)$, where $a$ is the semi-major axis and $e$ is the eccentricity. For Mercury $a\approx 5.79\times 10^7\,km$ and $e\approx 0.206$, so $l\approx 5.55\times 10^7\,km$ and
+
+$$
+\Delta\phi\approx 5.0\times 10^{-7}\,rad\approx 0.10''\quad\textnormal{per orbit}\,.
+$$
+
+Mercury completes about $415$ orbits in a century, which gives $\approx 43''$ per century. This is exactly the part of the observed precession that could not be explained by the influence of other planets in Newtonian theory.
+
+## Effective potential
+
+We can learn a lot about the orbits without solving the geodesic equation. Let us rewrite the equation for $\dot{r}$ as
+
+$$
+\frac{1}{2}\dot{r}^2+V(r)=\frac{1}{2}E^2\,,
+$$
+
+where
+
+$$
+V(r)=\frac{1}{2}\left(k+\frac{J^2}{r^2}\right)\left(1-\frac{2M}{r}\right)=\frac{k}{2}-\frac{kM}{r}+\frac{J^2}{2r^2}-\frac{MJ^2}{r^3}\,.
+$$
+
+This is the equation for a particle with unit mass moving in one dimension in the **effective potential** $V(r)$. The second and third terms are the Newtonian potential and the centrifugal barrier. The last term is new in General Relativity: it is attractive and dominates at small $r$. This means that, unlike in Newtonian gravity, a particle with $J\neq 0$ can fall into the centre.
+
+Circular orbits have constant $r$, and therefore they are located at $V'(r)=0$. They are stable at a minimum of $V$ and unstable at a maximum.
+
+### Photon sphere
+
+For light we take $k=0$:
+
+$$
+\boxed{V'(r)=-\frac{J^2}{r^3}+\frac{3MJ^2}{r^4}=0}\quad\Rightarrow\quad\boxed{r=3M}\,.
+$$
+
+This is a maximum, so light can orbit at $r=3M$ but the orbit is unstable. Since $V(3M)=\frac{J^2}{54M^2}$, a light ray coming from infinity can only pass over the maximum if $E^2>\frac{J^2}{27M^2}$. The ratio $b=\frac{J}{E}$ is the impact parameter, so all light rays with
+
+$$
+b<3\sqrt{3}M
+$$
+
+are captured. This determines the size of the shadow of a (non-rotating) black hole.
+
+### Innermost stable circular orbit
+
+For massive particles we take $k=1$:
+
+$$
+\boxed{V'(r)=\frac{M}{r^2}-\frac{J^2}{r^3}+\frac{3MJ^2}{r^4}=0}\quad\Rightarrow\quad\boxed{r_\pm=\frac{J^2\pm\sqrt{J^4-12M^2J^2}}{2M}}\,.
+$$
+
+If $J^2>12M^2$ then there are two circular orbits: the outer one at $r_+$ is stable and the inner one at $r_-$ is unstable. If $J^2<12M^2$ there are no circular orbits at all. At $J^2=12M^2$ the two orbits merge at
+
+$$
+r=\frac{J^2}{2M}=6M\,.
+$$
+
+This is the **innermost stable circular orbit** (ISCO). In Newtonian gravity stable circular orbits exist for any radius.
+
+```{admonition} Exercise
+:class: warning
+
+Show that a particle on the innermost stable circular orbit has $E^2=\frac{8}{9}$. Since a particle at rest at infinity has $E=1$, conclude that matter slowly spiralling in to this orbit can release about $6\%$ of its rest mass energy.
+```
+
+```{admonition} Exercise
+:class: warning
+
+Show that for a circular orbit of a massive particle $\left(\frac{d\phi}{dt}\right)^2=\frac{M}{r^3}$, which has the same form as Kepler's third law.
+
+Hint: use the Euler-Lagrange equation for $r$ with $\dot{r}=\ddot{r}=0$.
+```
