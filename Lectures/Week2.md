@@ -142,9 +142,9 @@ $$
 
 This trajectory is depicted in the figure below
 
-```{image} Week2_pictures/week2_picture4.png
+```{image} figures/week2_picture4.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 400px
 :align: center
 ```
 
@@ -163,9 +163,9 @@ $$
 
 We illustrate this coordinate system in the figure below.
 
-```{image} Week2_pictures/week2_picture5.png
+```{image} figures/week2_picture5.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 400px
 :align: center
 ```
 
@@ -208,7 +208,7 @@ Freely-falling  (not-rotating) frames are *locally* inertial, i.e. all physical 
 
 The notion of local inertial frame can be intuitively understood in the following example: imagine the curved surface of a sphere and the tangent plane to it at some point.
 
-```{image} Week2_pictures/week2_picture6.png
+```{image} figures/week2_picture6.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -222,9 +222,9 @@ In the previous section we said that constant gravitational force cannot be dist
 
 Consider the field due to a mass (e.g. a planet) at two nearby points $\vec{x}_1$ and $\vec{x}_2$:
 
-```{image} Week2_pictures/week2_picture1.png
+```{image} figures/week2_picture1.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 320px
 :align: center
 ```
 
@@ -248,9 +248,9 @@ This means that roughly $\ddot{y}_i=-(\partial_j\partial_i\phi)y^j$, so $\ddot{y
 
 Let us first introduce a particular set of observers that will allow us to talk about events in presence of gravity. Let us imagine that we have a lattice of rods with clocks attached to them.
 
-```{image} Week2_pictures/week2_picture7.png
+```{image} figures/week2_picture7.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 360px
 :align: center
 ```
 
@@ -267,7 +267,7 @@ Spacetimes that are stationary but not static can arise around for example rotat
 
 Consider  shining light  along a freely-falling tube. In the local inertial frame attached to the tube, light passes through the tube as in an inertial frame in Special Relativity. But in the rigid lattice frame, the tube falls downward and therefore also the light needs to follow its trajectory. This means that the light ray must be deflected downwards by gravity!
 
-```{image} Week2_pictures/week2_picture8.png
+```{image} figures/week2_picture8.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -299,7 +299,7 @@ which means that time goes slower in the presence of a massive, gravitational ob
 
 Consider a photon moving down towards Earth. At a particular instance, the photon passes  through the roof of a freely falling cabin (i.e. local inertial frame) which is stationary with respect to the rigid lattice at that instant. Say that this is the time $t=0$ according to the local inertial frame observer.
 
-```{image} Week2_pictures/week2_picture2.png
+```{image} figures/week2_picture2.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -307,7 +307,7 @@ Consider a photon moving down towards Earth. At a particular instance, the photo
 
 We assume that the cabin has the height $\Delta h$ and the photon has frequency $\nu$ in the local inertial frame. Local inertial observer just sees Special Relativity.
 
-```{image} Week2_pictures/week2_picture3.png
+```{image} figures/week2_picture3.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center

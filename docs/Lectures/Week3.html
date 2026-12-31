@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/format.css?v=c1168b34" />
@@ -411,7 +411,7 @@
 \[
 x'^\mu=\Lambda^\mu_{\,\,\nu}x^\nu\,.
 \]</div>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture1.png"><img alt="../_images/week3_picture1.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture1.png" style="width: 600px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture1.svg"><img alt="../_images/week3_picture1.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture1.svg" style="width: 600px;" />
 </a>
 <p>Coordinate transformations induce transformations on the components of four-vectors and tensors. For example, a four-vector with components <span class="math notranslate nohighlight">\(v^\mu\)</span> in the <span class="math notranslate nohighlight">\(x^\mu\)</span>-coordinates has components</p>
 <div class="math notranslate nohighlight">
@@ -454,7 +454,7 @@ T'^\mu_{\,\,\,\,\nu}=\Lambda^\mu_{\,\,\lambda}(\Lambda^{-1})^\kappa_{\,\,\nu}T^\
 <h2><span class="section-number">3.2. </span>General coordinate transformations<a class="headerlink" href="#general-coordinate-transformations" title="Link to this heading">#</a></h2>
 <p>We would like to write the laws of physics in a way that makes no reference to the choice of coordinates used to parametrise space-time. This requires tensor calculus in general coordinate systems.</p>
 <p>Let us consider a simple example of two-dimensional polar coordinates:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture2.png"><img alt="../_images/week3_picture2.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture2.png" style="width: 600px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture2.svg"><img alt="../_images/week3_picture2.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture2.svg" style="width: 600px;" />
 </a>
 <p>In standard Euclidean geometry the distance <span class="math notranslate nohighlight">\(\delta s^2\)</span> between the nearby points can be calculated as:</p>
 <div class="math notranslate nohighlight">
@@ -518,10 +518,10 @@ y=r\sin\theta,
 g'_{ij}=\frac{\partial x^k}{\partial x'^i}\delta_{kl}\frac{\partial x^l}{\partial x'^j}\,.
 \]</div>
 <p>We can give an interpretation to the calculations above. We are used to thinking of polar coordinates like this:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture3.png"><img alt="../_images/week3_picture3.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture3.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture3.svg"><img alt="../_images/week3_picture3.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture3.svg" style="width: 400px;" />
 </a>
 <p>But we could simply look at a plane with axes <span class="math notranslate nohighlight">\(r\)</span> and <span class="math notranslate nohighlight">\(\theta\)</span></p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture4.png"><img alt="../_images/week3_picture4.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture4.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture4.svg"><img alt="../_images/week3_picture4.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture4.svg" style="width: 380px;" />
 </a>
 <p>This plane also describes the geometry of the usual <span class="math notranslate nohighlight">\((x,y)\)</span> plane so long as we use <span class="math notranslate nohighlight">\(\delta s^2=\delta r^2+r^2\delta\theta^2\)</span> to define the notion of distance (the metric)!</p>
 <p>In any coordinates we can write <span class="math notranslate nohighlight">\(\delta s^2=g_{ij}\delta x^i\delta x^j\)</span>, where we call <span class="math notranslate nohighlight">\(\delta s^2\)</span> the <strong>line element</strong> and <span class="math notranslate nohighlight">\(g_{ij}\)</span> are the components of the <strong>metric tensor</strong>.</p>
@@ -536,7 +536,7 @@ g'_{ij}=\frac{\partial x^k}{\partial x'^i}\delta_{kl}\frac{\partial x^l}{\partia
 g'_{ij}=g_{kl}\frac{\partial x^k}{\partial x'^i}\frac{\partial x^l}{\partial x'^j}\,.
 \]</div>
 <p>Another example is given by a two-sphere with radius <span class="math notranslate nohighlight">\(R\)</span> in <span class="math notranslate nohighlight">\(\mathbb{R}^3\)</span>. We will use spherical polar coordinates <span class="math notranslate nohighlight">\((\theta,\phi)\)</span> (there are two coordinates as this is a two-dimensional surface).</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture7.png"><img alt="../_images/week3_picture7.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture7.png" style="width: 500px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture7.svg"><img alt="../_images/week3_picture7.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture7.svg" style="width: 500px;" />
 </a>
 <p>Now we want to ask the question: what is the metric in the left pictures which corresponds to the usual notion of distance in the right picture?</p>
 <p>We start from a three-dimensional Euclidean space with line element <span class="math notranslate nohighlight">\(\delta s^2=\delta x^2+\delta y^2+\delta z^2\)</span> and use the explicit form for the transformation to spherical coordinates:</p>
@@ -572,10 +572,10 @@ R\cos\theta\sin\phi&amp;R\sin\theta\cos\phi\\
 <section id="vectors">
 <h3><span class="section-number">3.2.1. </span>Vectors<a class="headerlink" href="#vectors" title="Link to this heading">#</a></h3>
 <p>In Cartesian coordinates we have the usual basis vectors <span class="math notranslate nohighlight">\(\hat{e}_x\)</span> and <span class="math notranslate nohighlight">\(\hat{e}_y\)</span>:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture5.png"><img alt="../_images/week3_picture5.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture5.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture5.svg"><img alt="../_images/week3_picture5.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture5.svg" style="width: 360px;" />
 </a>
 <p>If we increase the <span class="math notranslate nohighlight">\(x\)</span>-coordinate by <span class="math notranslate nohighlight">\(\delta x\)</span> then we need to move by vector <span class="math notranslate nohighlight">\(\hat{e}_x \delta x\)</span>. Can we do the same thing in polar coordinates?</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture6.png"><img alt="../_images/week3_picture6.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture6.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture6.svg"><img alt="../_images/week3_picture6.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture6.svg" style="width: 320px;" />
 </a>
 <p>As before, if we increase <span class="math notranslate nohighlight">\(r\)</span> by <span class="math notranslate nohighlight">\(\delta r\)</span> then we need to move along the vector <span class="math notranslate nohighlight">\(\hat{e}_r\)</span> by <span class="math notranslate nohighlight">\(\hat{e}_r\delta r\)</span>. Similarly, if we increase the <span class="math notranslate nohighlight">\(\theta\)</span> coordinate. The relation between the two pictures is:</p>
 <div class="math notranslate nohighlight">
@@ -642,7 +642,7 @@ x'^\mu=x'^\mu(x),\qquad\qquad x^\mu=x^\mu(x')\,,
 v'^\mu(x')=\frac{\partial x'^\mu}{\partial x^\nu}\Big|_x v^\nu(x)\,.
 \]</div>
 </div>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture8.png"><img alt="../_images/week3_picture8.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture8.png" style="width: 500px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture8.svg"><img alt="../_images/week3_picture8.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture8.svg" style="width: 500px;" />
 </a>
 <p>We know <span class="math notranslate nohighlight">\(x'^\mu\)</span> as functions of the <span class="math notranslate nohighlight">\(x^\mu\)</span>, we can therefore find <span class="math notranslate nohighlight">\(\frac{\partial x'^\mu}{\partial x^\nu}\)</span> by differentiation. Evaluating this at the point <span class="math notranslate nohighlight">\(x_0^\mu\)</span> gives a matrix <span class="math notranslate nohighlight">\(M^\mu_{\,\,\nu}=\frac{\partial x'^\mu}{\partial x^\nu}\Big|_{x_0}\)</span>. This matrix transforms the components of a vector at the point <span class="math notranslate nohighlight">\(x_0\)</span> in the two coordinate systems as</p>
 <div class="math notranslate nohighlight">
@@ -785,7 +785,7 @@ dx'^\mu=\frac{\partial x'^\mu}{\partial x^\nu}dx^\nu\,,
 <section id="finite-distances-intervals">
 <h2><span class="section-number">3.5. </span>Finite distances/intervals<a class="headerlink" href="#finite-distances-intervals" title="Link to this heading">#</a></h2>
 <p>Suppose we have a (curved) path with parameter <span class="math notranslate nohighlight">\(\lambda\)</span>:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture9.png"><img alt="../_images/week3_picture9.png" class="bg-primary mb-1 align-center" src="../_images/week3_picture9.png" style="width: 500px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week3_picture9.svg"><img alt="../_images/week3_picture9.svg" class="bg-primary mb-1 align-center" src="../_images/week3_picture9.svg" style="width: 500px;" />
 </a>
 <p>Given a metric tensor <span class="math notranslate nohighlight">\(g_{\mu\nu}\)</span> we define the infinitesimal length of <span class="math notranslate nohighlight">\(dx^\mu\)</span> to be <span class="math notranslate nohighlight">\(ds=\sqrt{|g_{\mu\nu}(x)dx^\mu dx^\nu|}\)</span>. For a timelike path <span class="math notranslate nohighlight">\(ds^2&lt;0\)</span> along the path so <span class="math notranslate nohighlight">\(ds=\sqrt{-g_{\mu\nu} dx^\mu dx^\nu}=d\tau\)</span>. For a spacelike path <span class="math notranslate nohighlight">\(ds^2&gt;0\)</span>, so <span class="math notranslate nohighlight">\(ds=\sqrt{g_{\mu\nu} dx^\mu dx^\nu}\)</span>.</p>
 <p>Then we define the length/interval along the paths</p>

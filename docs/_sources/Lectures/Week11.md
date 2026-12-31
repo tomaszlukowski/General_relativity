@@ -22,7 +22,7 @@ $$
 
 For example, consider a box full of particles, which are at rest with respect to the box, in Special Relativity in an inertial frame where the box has three-velocity $\vec{v}$.
 
-```{image} Week11_pictures/week11_picture1.png
+```{image} figures/week11_picture1.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -62,7 +62,7 @@ $$
 
 We still need to determine the stress-energy tensor $T^{ij}$. This gives the force in the $i^{th}$ direction acting on a surface of normal direction $j$ per unit area
 
-```{image} Week11_pictures/week11_picture2.png
+```{image} figures/week11_picture2.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center

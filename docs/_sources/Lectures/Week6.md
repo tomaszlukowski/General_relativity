@@ -40,9 +40,9 @@ $$
 
 What is the corresponding statement in GR? To answer this, consider a family of timelike geodesics, smoothly labelled by a parameter $s$, with $\tau$ the proper time along each geodesic so that $x^\mu(\tau;s)$ describe the family:
 
-```{image} Week6_pictures/week6_picture1.png
+```{image} figures/week6_picture1.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 330px
 :align: center
 ```
 
@@ -198,7 +198,7 @@ This is Noether's theorem in General Relativity.
 
 Given a path $x^\mu(\lambda)$ we say that a vector $W^\mu$ is parallel transported along the path if $\frac{D W^\mu}{D\lambda}=0$.
 
-```{image} Week6_pictures/week6_picture2.png
+```{image} figures/week6_picture2.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -210,7 +210,7 @@ Given a vector $W_0^\mu$ at $\lambda=0$, we can solve the equation $\frac{DW^\mu
 
 The value of $W^\mu$ at the end of the path depends on which path was taken.
 
-```{image} Week6_pictures/week6_picture3.png
+```{image} figures/week6_picture3.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -220,7 +220,7 @@ If a vector $W^\mu$ is parallel transported along a geodesic with tangent vector
 
 For example, on $S^2$, the $W^i V_i$ is dot product of vectors:
 
-```{image} Week6_pictures/week6_picture4.png
+```{image} figures/week6_picture4.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -230,7 +230,7 @@ We can extend the notion of parallel transport to vector fields: a congruence of
 
 The tangent vector $X^\mu=\frac{\partial x^\mu}{\partial \lambda}$ then becomes a vector field over all of the patch of space covered by the curves.
 
-```{image} Week6_pictures/week6_picture5.png
+```{image} figures/week6_picture5.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -256,7 +256,7 @@ $$
 
 The Riemann tensor can be understood as follows:
 
-```{image} Week6_pictures/week6_picture6.png
+```{image} figures/week6_picture6.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center

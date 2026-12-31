@@ -8,6 +8,7 @@
 - Week 11 - added the fluid equation, cosmological constant and solutions for the scale factor
 - Weeks 7-11 - added exercises
 - Added a page with conventions
+- Hand-drawn figures redrawn with Python (code in `figures/`, originals kept in `Lectures/WeekN_pictures/`)
 
 ## 28.03.2022
 

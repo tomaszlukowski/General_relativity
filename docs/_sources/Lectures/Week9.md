@@ -4,7 +4,7 @@
 
 In this part of the lecture, we want to think about the Universe as a whole. The Universe is built out of stars and galaxies, but if we zoom out then they appear as a smooth fluid (like molecules in a glass of water).
 
-```{image} Week9_pictures/week9_picture1.png
+```{image} figures/week9_picture1.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -41,7 +41,7 @@ The function $a(t)$ is called the **scale factor**.
 
 Let us focus on the following situation:
 
-```{image} Week9_pictures/week9_picture2.png
+```{image} figures/week9_picture2.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -113,7 +113,7 @@ We can find a class of solutions to this equation: let us take $\dot{\vec{x}}=\v
 
 The physical distance between observers at fixed $\vec{x}$ is changing with time because $a(t)$ changes with time.
 
-```{image} Week9_pictures/week9_picture3.png
+```{image} figures/week9_picture3.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -181,7 +181,7 @@ $$
 
 This implies that $\vec{x}=(x_0\pm \sigma,y_0,z_0)=\vec{x}_0\pm \sigma \hat{p}$, where $\hat{p}$ is the unit vector in direction of $\vec{p}$. Using conformal time, light rays follow $45^\circ$ lines like in the Minkowski space.
 
-```{image} Week9_pictures/week9_picture4.png
+```{image} figures/week9_picture4.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -193,7 +193,7 @@ Next, we want to ask what happens to the frequency of light rays as they propaga
 
 Consider a galaxy at $x=x_g$ sending light signals back to observer at $x=0$, as in the figure.
 
-```{image} Week9_pictures/week9_picture5.png
+```{image} figures/week9_picture5.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center

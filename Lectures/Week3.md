@@ -8,7 +8,7 @@ $$
 x'^\mu=\Lambda^\mu_{\,\,\nu}x^\nu\,.
 $$
 
-```{image} Week3_pictures/week3_picture1.png
+```{image} figures/week3_picture1.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -61,7 +61,7 @@ We would like to write the laws of physics in a way that makes no reference to t
 
 Let us consider a simple example of two-dimensional polar coordinates:
 
-```{image} Week3_pictures/week3_picture2.png
+```{image} figures/week3_picture2.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -141,17 +141,17 @@ $$
 
 We can give an interpretation to the calculations above. We are used to thinking of polar coordinates like this:
 
-```{image} Week3_pictures/week3_picture3.png
+```{image} figures/week3_picture3.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 400px
 :align: center
 ```
 
 But we could simply look at a plane with axes $r$ and $\theta$
 
-```{image} Week3_pictures/week3_picture4.png
+```{image} figures/week3_picture4.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 380px
 :align: center
 ```
 
@@ -173,7 +173,7 @@ $$
 
 Another example is given by a two-sphere with radius $R$ in $\mathbb{R}^3$. We will use spherical polar coordinates $(\theta,\phi)$ (there are two coordinates as this is a two-dimensional surface).
 
-```{image} Week3_pictures/week3_picture7.png
+```{image} figures/week3_picture7.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -219,17 +219,17 @@ is the metric that we were looking for.
 
 In Cartesian coordinates we have the usual basis vectors $\hat{e}_x$ and $\hat{e}_y$:
 
-```{image} Week3_pictures/week3_picture5.png
+```{image} figures/week3_picture5.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 360px
 :align: center
 ```
 
 If we increase the $x$-coordinate by $\delta x$ then we need to move by vector $\hat{e}_x \delta x$. Can we do the same thing in polar coordinates?
 
-```{image} Week3_pictures/week3_picture6.png
+```{image} figures/week3_picture6.svg
 :class: bg-primary mb-1
-:width: 300px
+:width: 320px
 :align: center
 ```
 
@@ -318,7 +318,7 @@ v'^\mu(x')=\frac{\partial x'^\mu}{\partial x^\nu}\Big|_x v^\nu(x)\,.
 $$
 ```
 
-```{image} Week3_pictures/week3_picture8.png
+```{image} figures/week3_picture8.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -493,7 +493,7 @@ As in Special Relativity, we can raise and lower indices with $g_{\mu\nu}$ and $
 
 Suppose we have a (curved) path with parameter $\lambda$:
 
-```{image} Week3_pictures/week3_picture9.png
+```{image} figures/week3_picture9.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center

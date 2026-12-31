@@ -42,7 +42,7 @@ $$
 
 To simplify our analysis, we will restrict our focus to the equatorial plane geodesics:
 
-```{image} Week8_pictures/week8_picture1.png
+```{image} figures/week8_picture1.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -154,7 +154,7 @@ $$
 
 where $b$ is a constant that can be interpreted as in the figure below
 
-```{image} Week8_pictures/week8_picture2.png
+```{image} figures/week8_picture2.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -182,7 +182,7 @@ $$
 
 We want a solution which is symmetric about $\phi=\frac{\pi}{2}$.
 
-```{image} Week8_pictures/week8_picture3.png
+```{image} figures/week8_picture3.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -214,9 +214,9 @@ $$
 
 What does this look like? For $\phi$ around zero we have $u_2\approx 2M>0$, so $r<\frac{b}{\sin\phi}$. For $\phi=\frac{\pi}{2}$ we have $u_2\approx M$ so $r<\frac{b}{\sin\phi}$ but it is closer to $\frac{b}{\sin\phi}$ than near $\phi=0$. For $\phi\approx \pi$, same as for $\phi\approx 0$ by symmetry.
 
-```{image} Week8_pictures/week8_picture4.png
+```{image} figures/week8_picture4.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 440px
 :align: center
 ```
 
@@ -244,7 +244,7 @@ This is twice the value $\frac{2GM}{c^2 b}\approx 0.87''$ that one gets in Newto
 
 In Newtonian gravity: planets should orbit the Sun following periodic elliptic orbits.
 
-```{image} Week8_pictures/week8_picture5.png
+```{image} figures/week8_picture5.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -252,7 +252,7 @@ In Newtonian gravity: planets should orbit the Sun following periodic elliptic o
 
 However, the orbit of Mercury was observed to rotate (or "precess") so that it does not just repeat the same path for each period.
 
-```{image} Week8_pictures/week8_picture6.png
+```{image} figures/week8_picture6.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -280,7 +280,7 @@ $$
 
 Now rotate axes such that
 
-```{image} Week8_pictures/week8_picture7.png
+```{image} figures/week8_picture7.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -326,7 +326,7 @@ $$
 
 period of $w$ is $\frac{2\pi}{\Omega}=2\pi\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}$. Note that our approximation was $Mu\ll 1$ and our solution is near $u=\frac{1}{l}$ so we are assuming that $\frac{M}{l}\ll 1$.
 
-```{image} Week8_pictures/week8_picture8.png
+```{image} figures/week8_picture8.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center

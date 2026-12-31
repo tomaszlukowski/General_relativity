@@ -10,7 +10,7 @@ $$
 
 Suppose the universe begins in a *Big Bang* at $\sigma=0$ when $a(0)=0$. We now sit at a point $\vec{x}_0$ in space at a finite value of $\sigma$. The coordinates $\vec{x}=(x,y,z)$ have infinite range, i.e. $-\infty<x,y,z<\infty$. This means that the spatial slice of the universe at fixed $\sigma$ has infinite size. But how much of the universe can we actually see? To answer this question, we must consider which parts of the universe we can have received light signals from:
 
-```{image} Week10_pictures/week10_picture1.png
+```{image} figures/week10_picture1.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -18,7 +18,7 @@ Suppose the universe begins in a *Big Bang* at $\sigma=0$ when $a(0)=0$. We now 
 
 Suppose we are at $\vec{x}=\vec{0}$ and consider a light ray coming towards us from the positive $x$-direction.
 
-```{image} Week10_pictures/week10_picture2.png
+```{image} figures/week10_picture2.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -30,7 +30,7 @@ The surface in spacetime made by the paths of the red photons is called the **pa
 
 At time $\sigma_0$, the particle horizon is at $|\vec{x}|=\sigma_0$.
 
-```{image} Week10_pictures/week10_picture3.png
+```{image} figures/week10_picture3.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -62,7 +62,7 @@ where finite ranges of $T$ and $R$ cover all of spacetime. This allows us to dra
 
 The picture of the Minkowski space is
 
-```{image} Week10_pictures/week10_picture4.png
+```{image} figures/week10_picture4.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -74,9 +74,9 @@ However, this is not generically true.
 
 For some spacetimes, the line of *future infinity* is spacelike. In such case, the picture becomes
 
-```{image} Week10_pictures/week10_picture5.png
+```{image} figures/week10_picture5.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 490px
 :align: center
 ```
 
@@ -86,9 +86,9 @@ The boundary (in spacetime) of the shaded region is called **future event horizo
 
 Similarly, the line of *past infinity* can be spacelike.
 
-```{image} Week10_pictures/week10_picture6.png
+```{image} figures/week10_picture6.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 420px
 :align: center
 ```
 
@@ -120,7 +120,7 @@ $$
 \boxed{-dt^2+t^2 dx^2=0}\quad\Rightarrow\quad \boxed{dt=\pm tdx}\quad\Rightarrow\quad\boxed{\pm\int dx=\int \frac{dt}{t}}\quad\Rightarrow\quad \boxed{\pm(x-x_0)=\log\frac{t}{t_0}}\quad\Rightarrow\quad \boxed{t=t_0 e^{\pm(x-x_0)}}
 $$
 
-```{image} Week10_pictures/week10_picture7.png
+```{image} figures/week10_picture7.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -140,9 +140,9 @@ $$
 t=\frac{1}{\frac{1}{t_0}\pm(x-x_0)}=\frac{t_0}{1\pm t_0(x-x_0)}\,.
 $$
 
-```{image} Week10_pictures/week10_picture8.png
+```{image} figures/week10_picture8.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 460px
 :align: center
 ```
 
@@ -150,9 +150,9 @@ As $x\to\pm\infty$ we have $t\to 0$. For the "+" solution, the denominator is ze
 
 As $t\to 0$ the light ray can reach any value of $x$. This means that there is no past horizon. As $t\to\infty$, light rays from $(x_0,t_0)$ are bounded to the interval $x_0-\frac{1}{t_0}<x<x_0+\frac{1}{t_0}$. Signals will never reach values of $x$ outside this region. This means that there is a future event horizon.
 
-```{image} Week10_pictures/week10_picture9.png
+```{image} figures/week10_picture9.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 430px
 :align: center
 ```
 
@@ -182,7 +182,7 @@ $$
 
 We have $0<t<\infty$ and therefore $-\infty<\sigma<\infty$. The light rays in $(\sigma,x)$ plane are
 
-```{image} Week10_pictures/week10_picture10.png
+```{image} figures/week10_picture10.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center
@@ -204,7 +204,7 @@ $$
 
 In this case when $0<t<\infty$, we get $-\infty <\sigma<1$.
 
-```{image} Week10_pictures/week10_picture11.png
+```{image} figures/week10_picture11.svg
 :class: bg-primary mb-1
 :width: 500px
 :align: center

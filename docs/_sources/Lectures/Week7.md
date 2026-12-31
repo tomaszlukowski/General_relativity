@@ -10,7 +10,7 @@ $$
 
 Consider the static gravitational field around a spherically symmetric object:
 
-```{image} Week7_pictures/week7_picture1.png
+```{image} figures/week7_picture1.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -37,7 +37,7 @@ $$
 
 as we move in the $\theta$ and $\phi$ directions. This gives the *normal* geometry of a two-sphere of radius $r$ in spherical coordinates $(\theta,\phi)$:
 
-```{image} Week7_pictures/week7_picture2.png
+```{image} figures/week7_picture2.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -58,7 +58,7 @@ We identify $M$ with the mass of the spherically symmetric object.
 - The solution is valid in the vacuum region around the object of mass $M$ (a different solution is needed inside it, depending on the mass distribution).
 - Usually the object itself extends beyond $r=2M$ (left figure):
 
-```{image} Week7_pictures/week7_picture3.png
+```{image} figures/week7_picture3.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -83,7 +83,7 @@ where $u=r-2M$ and the approximation is valid for $r_0$ close to $2M$.
 
 Consider two fixed observers, one vertically above the other, held in place by rocket engines.
 
-```{image} Week7_pictures/week7_picture4.png
+```{image} figures/week7_picture4.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -118,7 +118,7 @@ Suppose that the observer at $r=r_1$ sends a pulse of light towards the observer
 
 As Schwarzschild is static, the flight time is the same whenever the signal is sent.
 
-```{image} Week7_pictures/week7_picture5.png
+```{image} figures/week7_picture5.svg
 :class: bg-primary mb-1
 :width: 400px
 :align: center
@@ -144,9 +144,9 @@ Important comments:
 
 Consider a probe falling radially into the field ($d\theta=d\phi=0$).
 
-```{image} Week7_pictures/week7_picture6.png
+```{image} figures/week7_picture6.svg
 :class: bg-primary mb-1
-:width: 400px
+:width: 430px
 :align: center
 ```
 

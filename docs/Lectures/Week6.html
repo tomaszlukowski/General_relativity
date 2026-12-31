@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/format.css?v=c1168b34" />
@@ -433,7 +433,7 @@ A^\mu:=\frac{D v^\mu}{D\tau}\,,
 \ddot{y}_i=-y^j(\partial_i \partial_j \phi)+\mathcal{O}(y^2).
 \]</div>
 <p>What is the corresponding statement in GR? To answer this, consider a family of timelike geodesics, smoothly labelled by a parameter <span class="math notranslate nohighlight">\(s\)</span>, with <span class="math notranslate nohighlight">\(\tau\)</span> the proper time along each geodesic so that <span class="math notranslate nohighlight">\(x^\mu(\tau;s)\)</span> describe the family:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture1.png"><img alt="../_images/week6_picture1.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture1.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture1.svg"><img alt="../_images/week6_picture1.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture1.svg" style="width: 330px;" />
 </a>
 <p>Nearby geodesics then correspond to values of <span class="math notranslate nohighlight">\(s\)</span> which are close. The separation between geodesics at <span class="math notranslate nohighlight">\(s\)</span> and <span class="math notranslate nohighlight">\(s+\delta s\)</span> at ‘time’ <span class="math notranslate nohighlight">\(\tau\)</span> is then described by the derivative <span class="math notranslate nohighlight">\(\frac{\partial x^\mu}{\partial s}\)</span> as</p>
 <div class="math notranslate nohighlight">
@@ -561,20 +561,20 @@ R_{\mu\nu}=0\,.
 <section id="geodesic-congruences-and-parallel-transport">
 <h2><span class="section-number">6.4. </span>Geodesic congruences and parallel transport<a class="headerlink" href="#geodesic-congruences-and-parallel-transport" title="Link to this heading">#</a></h2>
 <p>Given a path <span class="math notranslate nohighlight">\(x^\mu(\lambda)\)</span> we say that a vector <span class="math notranslate nohighlight">\(W^\mu\)</span> is parallel transported along the path if <span class="math notranslate nohighlight">\(\frac{D W^\mu}{D\lambda}=0\)</span>.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture2.png"><img alt="../_images/week6_picture2.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture2.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture2.svg"><img alt="../_images/week6_picture2.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture2.svg" style="width: 300px;" />
 </a>
 <p>For example if <span class="math notranslate nohighlight">\(x^\mu(\lambda)\)</span> is affinely parametrised geodesic then the tangent vector <span class="math notranslate nohighlight">\(V^\mu=\frac{dx^\mu}{d\lambda}\)</span> has <span class="math notranslate nohighlight">\(\frac{DV^\mu}{D\lambda}=0\)</span>.</p>
 <p>Given a vector <span class="math notranslate nohighlight">\(W_0^\mu\)</span> at <span class="math notranslate nohighlight">\(\lambda=0\)</span>, we can solve the equation <span class="math notranslate nohighlight">\(\frac{DW^\mu}{D\lambda}=0\)</span>, that is a first order ordinary differential equation, to find <span class="math notranslate nohighlight">\(W^\mu(\lambda)\)</span> such that <span class="math notranslate nohighlight">\(W^\mu(0)=W_0^\mu\)</span> and it is parallel transported along a given path <span class="math notranslate nohighlight">\(x^\mu(\lambda)\)</span>.</p>
 <p>The value of <span class="math notranslate nohighlight">\(W^\mu\)</span> at the end of the path depends on which path was taken.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture3.png"><img alt="../_images/week6_picture3.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture3.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture3.svg"><img alt="../_images/week6_picture3.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture3.svg" style="width: 300px;" />
 </a>
 <p>If a vector <span class="math notranslate nohighlight">\(W^\mu\)</span> is parallel transported along a geodesic with tangent vector <span class="math notranslate nohighlight">\(V^\mu=\frac{dx^\mu}{d\lambda}\)</span> then <span class="math notranslate nohighlight">\(W^\mu V_\mu\)</span> is constant.</p>
 <p>For example, on <span class="math notranslate nohighlight">\(S^2\)</span>, the <span class="math notranslate nohighlight">\(W^i V_i\)</span> is dot product of vectors:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture4.png"><img alt="../_images/week6_picture4.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture4.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture4.svg"><img alt="../_images/week6_picture4.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture4.svg" style="width: 300px;" />
 </a>
 <p>We can extend the notion of parallel transport to vector fields: a congruence of curves is a smooth family of curves such that each point in spacetime lies on exactly one of the curves. In four-dimensional spacetime the curves are labelled by 3 parameters + the parameter <span class="math notranslate nohighlight">\(\lambda\)</span>, i.e. the parameter <span class="math notranslate nohighlight">\(\lambda\)</span> along the curves becomes one of the coordinates on spacetime.</p>
 <p>The tangent vector <span class="math notranslate nohighlight">\(X^\mu=\frac{\partial x^\mu}{\partial \lambda}\)</span> then becomes a vector field over all of the patch of space covered by the curves.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture5.png"><img alt="../_images/week6_picture5.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture5.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture5.svg"><img alt="../_images/week6_picture5.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture5.svg" style="width: 300px;" />
 </a>
 <p>We have for any vector field <span class="math notranslate nohighlight">\(W^\mu(x)\)</span> on spacetime</p>
 <div class="math notranslate nohighlight">
@@ -592,7 +592,7 @@ R_{\mu\nu}=0\,.
 X^\nu \nabla_\nu X^\mu=\frac{DX^\mu}{D\lambda}=0\,.
 \]</div>
 <p>The Riemann tensor can be understood as follows:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture6.png"><img alt="../_images/week6_picture6.png" class="bg-primary mb-1 align-center" src="../_images/week6_picture6.png" style="width: 300px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week6_picture6.svg"><img alt="../_images/week6_picture6.svg" class="bg-primary mb-1 align-center" src="../_images/week6_picture6.svg" style="width: 300px;" />
 </a>
 <div class="math notranslate nohighlight">
 \[

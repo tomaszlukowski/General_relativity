@@ -18,7 +18,7 @@ In this series of lectures you will learn how to understand the effects that we 
 
 In Newtonian physics, time is **absolute** $\rightarrow$ all observers and clocks agree on all time measurements. The transformation law between *inertial frames* moving with constant relative velocity looks like this:
 
-```{image} Week1_pictures/week1_picture1.png
+```{image} figures/week1_picture1.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -53,7 +53,7 @@ But, the transformation between them is different because the time is not absolu
 
 In Special Relativity, the previous picture needs to be modified and it looks like this:
 
-```{image} Week1_pictures/week1_picture2.png
+```{image} figures/week1_picture2.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -73,7 +73,7 @@ $$
 
 A very important consequence is that time measurements are **not** the same for all observers. In particular, the amount of time that passes according to a physical clock depends on how the clock moves:
 
-```{image} Week1_pictures/week1_picture3.png
+```{image} figures/week1_picture3.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -112,7 +112,7 @@ We say that the separation between two events given by the four-vector $\Delta x
 
 This can be visualised by drawing the light-cone decomposition of the Minkowski space:
 
-```{image} Week1_pictures/week1_picture4.png
+```{image} figures/week1_picture4.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -124,7 +124,7 @@ In the previous part we found invariant interval between two events. In General 
 
 Consider a path $\gamma$ in spacetime parametrised by the parameter $\lambda$:
 
-```{image} Week1_pictures/week1_picture5.png
+```{image} figures/week1_picture5.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -174,7 +174,7 @@ $$
 
 For example, the $t$ coordinate of an inertial frame corresponds to the proper time as recorded by a clock which is stationary in that frame:
 
-  ```{image} Week1_pictures/week1_picture6.png
+  ```{image} figures/week1_picture6.svg
   :class: bg-primary mb-1
   :width: 300px
   :align: center
@@ -218,7 +218,7 @@ Find an invariant expression for the energy of the particle as seen by an observ
 
 To answer this question we need to first ask what we mean by 'seen by an observer'. This just means that we are looking for the first component of the four-momentum in the inertial frame where the observer is at rest at a given point.
 
-```{image} Week1_pictures/week1_picture7.png
+```{image} figures/week1_picture7.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -238,7 +238,7 @@ $$
 
 for the trajectory depicted below:
 
-```{image} Week1_pictures/week1_picture8.png
+```{image} figures/week1_picture8.svg
 :class: bg-primary mb-1
 :width: 300px
 :align: center
@@ -320,7 +320,7 @@ Word of warning when using the simpler action which we defined above: this actio
 
 Before we close this part, we want to describe accelerating frames in Newtonian physics. Consider two reference frames:
 
-```{image} Week1_pictures/week1_picture9.png
+```{image} figures/week1_picture9.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center
@@ -336,7 +336,7 @@ $$
 
 This motion can be depicted as:
 
-```{image} Week1_pictures/week1_picture10.png
+```{image} figures/week1_picture10.svg
 :class: bg-primary mb-1
 :width: 600px
 :align: center

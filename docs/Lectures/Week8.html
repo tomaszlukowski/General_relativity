@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/format.css?v=c1168b34" />
@@ -442,7 +442,7 @@ r_S=\frac{2GM}{c^2}\approx 3\times 10^{3}m\approx 3km\,.
 L=-\left(1-\frac{2M}{r}\right)\dot{t}^2+\frac{\dot{r}^2}{1-\frac{2M}{r}}+r^2(\dot{\theta}^2+\sin^2\theta \dot{\phi}^2)\,.
 \]</div>
 <p>To simplify our analysis, we will restrict our focus to the equatorial plane geodesics:</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture1.png"><img alt="../_images/week8_picture1.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture1.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture1.svg"><img alt="../_images/week8_picture1.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture1.svg" style="width: 400px;" />
 </a>
 <p>This is possible because:</p>
 <ul class="simple">
@@ -539,7 +539,7 @@ J^2\left(\frac{du}{d\phi}\right)^2+J^2 u^2=E^2-k+\frac{2Mk}{r}+\frac{2MJ^2}{r^3}
 u=\frac{1}{b}\sin\phi\,,
 \]</div>
 <p>where <span class="math notranslate nohighlight">\(b\)</span> is a constant that can be interpreted as in the figure below</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture2.png"><img alt="../_images/week8_picture2.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture2.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture2.svg"><img alt="../_images/week8_picture2.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture2.svg" style="width: 400px;" />
 </a>
 <p>In this approximation, the ray passes by the object in a straight line, as it would in Newtonian theory.</p>
 <p>Now we can include GR corrections. We re-introduce the <span class="math notranslate nohighlight">\(3Mu^2\)</span> term and expand <span class="math notranslate nohighlight">\(u\)</span> in powers of <span class="math notranslate nohighlight">\(\frac{1}{b}\)</span>:</p>
@@ -558,7 +558,7 @@ u=\frac{1}{b}\sin\phi+\frac{1}{b^2}u_2(\phi)+\frac{1}{b^3}u_3(\phi)+\ldots\,.
 \frac{d^2u_2}{d\phi^2}+u_2=3M\sin^2\phi+\mathcal{O}\left(\frac{1}{b}\right)=\frac{3M}{2}(1-\cos(2\phi))+\mathcal{O}\left(\frac{1}{b}\right).
 \]</div>
 <p>We want a solution which is symmetric about <span class="math notranslate nohighlight">\(\phi=\frac{\pi}{2}\)</span>.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture3.png"><img alt="../_images/week8_picture3.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture3.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture3.svg"><img alt="../_images/week8_picture3.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture3.svg" style="width: 400px;" />
 </a>
 <p>We do not want to consider the homogeneous equation part of solution (like <span class="math notranslate nohighlight">\(A\sin\phi+B\cos\phi\)</span>), and we just want to focus on a particular solution. We try:</p>
 <div class="math notranslate nohighlight">
@@ -581,7 +581,7 @@ u_2=\frac{M}{2}(3+\cos(2\phi))\,.
 u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^3}\right).
 \]</div>
 <p>What does this look like? For <span class="math notranslate nohighlight">\(\phi\)</span> around zero we have <span class="math notranslate nohighlight">\(u_2\approx 2M&gt;0\)</span>, so <span class="math notranslate nohighlight">\(r&lt;\frac{b}{\sin\phi}\)</span>. For <span class="math notranslate nohighlight">\(\phi=\frac{\pi}{2}\)</span> we have <span class="math notranslate nohighlight">\(u_2\approx M\)</span> so <span class="math notranslate nohighlight">\(r&lt;\frac{b}{\sin\phi}\)</span> but it is closer to <span class="math notranslate nohighlight">\(\frac{b}{\sin\phi}\)</span> than near <span class="math notranslate nohighlight">\(\phi=0\)</span>. For <span class="math notranslate nohighlight">\(\phi\approx \pi\)</span>, same as for <span class="math notranslate nohighlight">\(\phi\approx 0\)</span> by symmetry.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture4.png"><img alt="../_images/week8_picture4.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture4.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture4.svg"><img alt="../_images/week8_picture4.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture4.svg" style="width: 440px;" />
 </a>
 <p>Let <span class="math notranslate nohighlight">\(\delta\)</span> be the total deflection angle. When <span class="math notranslate nohighlight">\(r=\infty\)</span>, we have <span class="math notranslate nohighlight">\(u=0\)</span> and moreover <span class="math notranslate nohighlight">\(\phi\)</span> is small when <span class="math notranslate nohighlight">\(u=0\)</span>. We look at <span class="math notranslate nohighlight">\(\phi\approx 0\)</span> and we set <span class="math notranslate nohighlight">\(u=0\)</span>. Then</p>
 <div class="math notranslate nohighlight">
@@ -603,10 +603,10 @@ u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^
 <section id="orbit-precession">
 <h2><span class="section-number">8.4. </span>Orbit precession<a class="headerlink" href="#orbit-precession" title="Link to this heading">#</a></h2>
 <p>In Newtonian gravity: planets should orbit the Sun following periodic elliptic orbits.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture5.png"><img alt="../_images/week8_picture5.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture5.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture5.svg"><img alt="../_images/week8_picture5.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture5.svg" style="width: 400px;" />
 </a>
 <p>However, the orbit of Mercury was observed to rotate (or “precess”) so that it does not just repeat the same path for each period.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture6.png"><img alt="../_images/week8_picture6.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture6.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture6.svg"><img alt="../_images/week8_picture6.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture6.svg" style="width: 400px;" />
 </a>
 <p>We will show that General Relativity predicts the correct angle of precession <span class="math notranslate nohighlight">\(\Delta\phi\)</span> for an almost circular orbit.</p>
 <p>To start, consider the orbital equation for a massive orbit</p>
@@ -625,7 +625,7 @@ u=\frac{1}{b}\sin\phi+\frac{M}{2b^2}(3+\cos(2\phi))+\mathcal{O}\left(\frac{1}{b^
 u=A\cos\phi+B\sin\phi+\frac{1}{l}\,.
 \]</div>
 <p>Now rotate axes such that</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture7.png"><img alt="../_images/week8_picture7.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture7.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture7.svg"><img alt="../_images/week8_picture7.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture7.svg" style="width: 400px;" />
 </a>
 <p>Then the solution is</p>
 <div class="math notranslate nohighlight">
@@ -659,7 +659,7 @@ u=\frac{1}{l}+w(\phi)\,,
 w=C+D\cos(\Omega\phi)\,,
 \]</div>
 <p>period of <span class="math notranslate nohighlight">\(w\)</span> is <span class="math notranslate nohighlight">\(\frac{2\pi}{\Omega}=2\pi\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\)</span>. Note that our approximation was <span class="math notranslate nohighlight">\(Mu\ll 1\)</span> and our solution is near <span class="math notranslate nohighlight">\(u=\frac{1}{l}\)</span> so we are assuming that <span class="math notranslate nohighlight">\(\frac{M}{l}\ll 1\)</span>.</p>
-<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture8.png"><img alt="../_images/week8_picture8.png" class="bg-primary mb-1 align-center" src="../_images/week8_picture8.png" style="width: 400px;" />
+<a class="bg-primary mb-1 reference internal image-reference" href="../_images/week8_picture8.svg"><img alt="../_images/week8_picture8.svg" class="bg-primary mb-1 align-center" src="../_images/week8_picture8.svg" style="width: 400px;" />
 </a>
 <p>We can now approximate <span class="math notranslate nohighlight">\(\left(1-\frac{6M}{l}\right)^{-\frac{1}{2}}\approx 1+\frac{3M}{l}+\mathcal{O}\left(\left(\frac{M}{l}\right)^2\right)\)</span>, and therefore the period is approximately</p>
 <div class="math notranslate nohighlight">
