@@ -49,3 +49,8 @@ latex:
 #html:
 #  use_issues_button: true
 #  use_repository_button: true
+
+# Cloudflare Web Analytics, added to every page
+html:
+  extra_footer: |
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "26a7b5a580584f51bec187072d80282d"}'></script>
